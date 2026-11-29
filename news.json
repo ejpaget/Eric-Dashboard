@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T12:30:26.198253Z",
+  "updatedAt": "2026-11-29T20:51:08.331172Z",
   "stories": [
     {
       "category": "Local",
@@ -58,11 +58,11 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Israeli leadership rivals hold talks to break election deadlock",
-      "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
       "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
-      "publishedAt": "2026-11-29T09:15:55Z"
+      "publishedAt": "2026-11-29T14:47:03Z"
     },
     {
       "category": "World",
@@ -76,15 +76,6 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Spaniards vote in general election with PM Sanchez in tight race",
-      "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
-      "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23db/live/6b57bb80-ebd1-11f1-b921-a7cc20e8a9fa.jpg",
-      "publishedAt": "2026-11-29T08:04:28Z"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
       "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
       "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
       "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
@@ -94,20 +85,38 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Google halts 'illegal construction' of Belgian AI data centre",
-      "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
-      "publishedAt": "2026-11-29T02:28:05Z"
+      "title": "Switzerland votes to ease strict arms export rules",
+      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg",
+      "publishedAt": "2026-11-29T14:09:46Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-      "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg",
-      "publishedAt": "2026-11-28T16:53:20Z"
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg",
+      "publishedAt": "2026-11-29T17:36:28Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "The Beach Boys co-founder Mike Love dies aged 85",
+      "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/713f/live/1ffb15b0-ebdb-11f1-99a1-253766e7ad8b.jpg",
+      "publishedAt": "2026-11-29T10:50:34Z"
+    },
+    {
+      "category": "Science & Tech",
+      "source": "BBC Science",
+      "title": "Flood risk and travel warning as heavy rain to hit Scotland",
+      "summary": "The Met Office has issued a warning stretching from the southern coast to the Highlands which comes into force overnight.",
+      "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5202/live/a975bae0-ec06-11f1-869f-09f725991889.jpg",
+      "publishedAt": "2026-11-29T15:53:06Z"
     },
     {
       "category": "Science & Tech",
@@ -126,15 +135,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d67/live/78face10-eb5b-11f1-9cf7-135cfa88f02c.jpg",
       "publishedAt": "2026-11-28T19:54:16Z"
-    },
-    {
-      "category": "Science & Tech",
-      "source": "BBC Science",
-      "title": "'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines",
-      "summary": "Skye Neville was just 10 when she started campaigning against single-use plastic in comics.",
-      "url": "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e651/live/f2b197d0-ebe1-11f1-8b3e-2f7fe53d3e04.jpg",
-      "publishedAt": "2026-11-28T17:30:49Z"
     },
     {
       "category": "Science & Tech",
