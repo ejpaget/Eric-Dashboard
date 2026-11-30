@@ -1,86 +1,104 @@
 {
-  "updatedAt": "2026-11-30T02:38:59.765434Z",
+  "updatedAt": "2026-11-30T12:17:40.348531Z",
   "stories": [
     {
       "category": "Local",
-      "source": "KCRA",
-      "title": "Grass Valley gears up for its 58th annual Cornish Christmas celebration - KCRA",
-      "summary": "Grass Valley gears up for its 58th annual Cornish Christmas celebration KCRA",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdlRiQllKRjdaeGIzbUs3clBpckxsOWJBN3FIR3BnZ0hQNHhRN3Vqc0VfVFdJT1QtUmpmZzQ4LTBvbFpQaS1lUzJYZkVDY3NvSlpIdkJDV292OHpjOG9ha1hfMUJXU2dCVlZDaHAwRVpoSkl0ZmV4NUhHQlk4WWVHdE5HWl82UnM?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-11-25T06:45:00Z"
+      "source": "The Union",
+      "title": "Building the Village You Deserve: Why Every Parent Needs a Community",
+      "summary": "",
+      "url": "https://www.theunion.com/online_features/family_living/building-the-village-you-deserve-why-every-parent-needs-a-community/article_d664aefe-e868-56fc-9c93-8baaf5f8bea5.html",
+      "imageUrl": "https://bloximages.chicago2.vip.townnews.com/theunion.com/content/tncms/assets/v3/editorial/b/38/b383bf6a-de37-5747-b682-a7e437bb2a17/6b0d51d8e6e3d.image.jpg?resize=300%2C180",
+      "publishedAt": "2026-11-30T06:00:00Z"
     },
     {
       "category": "Local",
-      "source": "IQAir",
-      "title": "Grass Valley Air Quality Index (AQI) and USA Air Pollution - IQAir",
-      "summary": "Grass Valley Air Quality Index (AQI) and USA Air Pollution IQAir",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uM0hpLUhNaUt6RUZzVW9hVnIxZTEzXy1OVVFmZGIwdlZRZEZCOFlKbUVUWUhSek1EamNLS3hHbThIQTluVmI1RjJnQmlRdUZSaUV2a0lqbGNzSFdlY01sQWdMR21iMENTR1JiMEV3?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-06-23T01:40:03Z"
+      "source": "The Union",
+      "title": "A Fresh Twist on Holiday Gathering and Gifting",
+      "summary": "",
+      "url": "https://www.theunion.com/online_features/food_recipes_entertaining/a-fresh-twist-on-holiday-gathering-and-gifting/article_13b62de5-cafe-53fd-b9e2-7ed93ce091c3.html",
+      "imageUrl": "https://bloximages.chicago2.vip.townnews.com/theunion.com/content/tncms/assets/v3/editorial/e/2d/e2dde289-1bf7-52f4-87a4-a404df584d25/6b0d51d9b4633.image.jpg?resize=300%2C180",
+      "publishedAt": "2026-11-30T06:00:00Z"
     },
     {
       "category": "Local",
-      "source": "Nevada County (.gov)",
-      "title": "Supervisors Approve $7 Million Grant-Funded Renovation of Grass Valley Veterans Hall - Nevada County (.gov)",
-      "summary": "Supervisors Approve $7 Million Grant-Funded Renovation of Grass Valley Veterans Hall Nevada County (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kQVkxSm9mOEdraG5lOGtaS2llS1BiaWI3cTlsdHRtME5pRDZrU3FXc0doVUJBXzlTVjYxTlltT0hrMUs2eGgwOFNaTUZxWUZBZml2SE5xU1JKMEptTXZqQUp4ZHFxakJnTkE?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-08-27T02:44:13Z"
+      "source": "The Union",
+      "title": "5 Things We Learned About Alzheimer's Disease in 2026",
+      "summary": "(StatePoint) 2026 brought major advances in our understanding of brain health and real progress in early detection, risk reduction and treatment of Alzheimer’s disease. Here are five of the most important things we learned:",
+      "url": "https://www.theunion.com/online_features/health_and_wellness/5-things-we-learned-about-alzheimers-disease-in-2026/article_bf4eb52c-9069-5f75-bc97-7bc8556cd05f.html",
+      "imageUrl": "https://bloximages.chicago2.vip.townnews.com/theunion.com/content/tncms/assets/v3/editorial/3/fd/3fdc63cb-f62d-55c6-b33f-ef77bf440ee6/6b0d51dccb5e6.image.jpg?resize=300%2C200",
+      "publishedAt": "2026-11-30T06:00:00Z"
     },
     {
       "category": "Local",
-      "source": "The Detroit News",
-      "title": "California College of Ayurveda to Open Integrative Ayurveda Clinics as It Moves Beyond Its Nevada City Campus - The Detroit News",
-      "summary": "California College of Ayurveda to Open Integrative Ayurveda Clinics as It Moves Beyond Its Nevada City Campus The Detroit News",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeE5KT0ZsdExtWU5Ib2p6djVjYXZOZWVFYVpRTW1yVHUtTmFTcDQ0Y0t4NDdCa1RqajZDQWh6MTlPQXpHSUhlblJpV0VXSU8tb3pRNUpSTG1zNURWRnNuMElxdkVhb2UyaDltamZ1TUQ2ZFFBbS1mNDJNUF82NmtESE9hUjBCV1A3N0l0VkdZbE1uNGxkU0R4Yk1DOGR4Mndwakx1REtFbkhHLV9ibkZOUnZpc3F1bjQ4VU5mTlc4M1FCdmxkZ1NNeDZkNHVWZC00M3dwLXd4ZXhfZHdYek9vLTZSTGdwb3huTTI4QzJYV2E0Y08tS1VWYw?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-11-27T17:27:12Z"
+      "source": "The Union",
+      "title": "5 Menopause Symptoms That May Feel Harder to Manage This Winter",
+      "summary": "",
+      "url": "https://www.theunion.com/online_features/health_and_wellness/5-menopause-symptoms-that-may-feel-harder-to-manage-this-winter/article_ddecfc83-f9a5-5a5b-b8fd-22f4532ae356.html",
+      "imageUrl": "https://bloximages.chicago2.vip.townnews.com/theunion.com/content/tncms/assets/v3/editorial/6/28/6284b11f-14dd-50bc-bc41-21e7a0874117/6b0d51df3c215.image.jpg?resize=300%2C180",
+      "publishedAt": "2026-11-30T06:00:00Z"
     },
     {
       "category": "Local",
-      "source": "capradio.org",
-      "title": "Gold built the Lava Cap Mine, but arsenic won't be its only legacy - capradio.org",
-      "summary": "Gold built the Lava Cap Mine, but arsenic won't be its only legacy capradio.org",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQXzBJWktROWNGYTA2ZDd0VU0yUWFqb1ZGVVRpSm11TzFPTHVLMzFWVkxZb01zQjVVVUI1VkpWYTNwWXFTYW5zR1Itb09KbGVlYmNRdGJqd1lmbXZKMkw1NUN2bWpaQ1U2RmdENmlVdHpuVmNaTndSa2I4VDNsNGNpaFVfQ2ZxRWt6cmZLREt4c3dHUE44ZHczMGVYVTgyYUVJcFdqM3duRkY2SVlNS1hB?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-07-29T07:00:00Z"
+      "source": "The Union",
+      "title": "5 Money Lessons Parents Can Teach Their Children",
+      "summary": "",
+      "url": "https://www.theunion.com/online_features/money_and_finance/5-money-lessons-parents-can-teach-their-children/article_65a3f8e2-0266-5e6d-b03e-b949c01a66ec.html",
+      "imageUrl": "https://bloximages.chicago2.vip.townnews.com/theunion.com/content/tncms/assets/v3/editorial/0/1c/01ce18ee-42ae-5466-859f-d919b8828d8b/6b0d51e1d1101.image.jpg?resize=300%2C180",
+      "publishedAt": "2026-11-30T06:00:00Z"
     },
     {
       "category": "Local",
-      "source": "YubaNet",
-      "title": "Happening Now – November 2026 - YubaNet",
-      "summary": "Happening Now – November 2026 YubaNet",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9oc2pzcm0xTzFQM2FwTlpqMFNxN0J6M1VlejljMnQxaFVJT3g1ZXRRenpodE1hYnJMOXRtTXZtNzBka0g2dWJiSg?oc=5",
+      "source": "The Union",
+      "title": "BLDC.com Highlights Versatile Brushless DC Motors for Robotics, Electric Mobility and Industrial Applications",
+      "summary": "",
+      "url": "https://www.theunion.com/online_features/press_releases/bldc-com-highlights-versatile-brushless-dc-motors-for-robotics-electric-mobility-and-industrial-applications/article_3ea342c6-fd15-5cf2-8bf1-41197f714e01.html",
       "imageUrl": "",
-      "publishedAt": "2026-11-01T07:00:00Z"
+      "publishedAt": "2026-11-30T03:00:01Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
-      "publishedAt": "2026-11-29T14:47:03Z"
+      "title": "Kim Jong Un to visit China, says state media",
+      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
+      "publishedAt": "2026-11-30T09:53:36Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Switzerland votes to ease strict arms export rules",
-      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg",
-      "publishedAt": "2026-11-29T14:09:46Z"
+      "title": "Modi revives bill to dramatically redraw India's political map",
+      "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40fb/live/6b798430-eca9-11f1-b49d-d3d9eece4b14.jpg",
+      "publishedAt": "2026-11-30T10:07:27Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
-      "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg",
-      "publishedAt": "2026-11-29T23:19:35Z"
+      "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+      "summary": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time.",
+      "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5607/live/2a68dea0-eca9-11f1-b49d-d3d9eece4b14.jpg",
+      "publishedAt": "2026-11-30T10:37:42Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+      "summary": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2025/live/80463340-ec27-11f1-99a1-253766e7ad8b.jpg",
+      "publishedAt": "2026-11-30T06:29:34Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Musetti leads Italy to fourth straight Davis Cup",
+      "summary": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title.",
+      "url": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb7e/live/2dcbebf0-ec4a-11f1-ab49-81fc5f09120f.jpg",
+      "publishedAt": "2026-11-29T23:53:23Z"
     },
     {
       "category": "World",
@@ -92,22 +110,67 @@
       "publishedAt": "2026-11-29T17:36:28Z"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-      "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg",
-      "publishedAt": "2026-11-28T23:14:55Z"
+      "category": "Sports",
+      "source": "ESPN",
+      "title": "QB Watson suffers 'significant' knee injury in closing minutes of Browns' loss",
+      "summary": "Coach Todd Monken said Deshaun Watson will undergo testing but said the team believes the injury is \"significant.\"",
+      "url": "https://www.espn.com/nfl/story/_/id/50641755/browns-qb-deshaun-watson-suffers-significant-leg-injury",
+      "imageUrl": "",
+      "publishedAt": "2026-11-30T07:01:00Z"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Harry Styles fan injured after falling from balcony at concert",
-      "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
-      "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee43/live/e511b200-ec35-11f1-99b6-a35a62fa4264.jpg",
-      "publishedAt": "2026-11-29T21:00:57Z"
+      "category": "Sports",
+      "source": "ESPN",
+      "title": "Mendoza leads Raiders' comeback for 1st win as starter: 'It's in his genetics'",
+      "summary": "Raiders rookie QB Fernando Mendoza led a second-half comeback in primetime Sunday at Cleveland to earn his first career win as a starter.",
+      "url": "https://www.espn.com/nfl/story/_/id/50642409/raiders-qb-fernando-mendoza-leads-second-half-comeback-vs-browns-first-win-starter",
+      "imageUrl": "",
+      "publishedAt": "2026-11-30T06:55:10Z"
+    },
+    {
+      "category": "Sports",
+      "source": "ESPN",
+      "title": "Fed up with 'unnecessary talk,' Juszczyk confronts Seahawks after 49ers' win",
+      "summary": "After San Francisco topped Seattle 20-17 on Sunday, tensions boiled over, and 49ers fullback Kyle Juszczyk confronted some Seahawks in a direct response to what he called some \"unnecessary talk\" from the opposition that he believes \"crossed the line.\"",
+      "url": "https://www.espn.com/nfl/story/_/id/50641049/fed-unnecessary-talk-juszczyk-49ers-confront-seahawks",
+      "imageUrl": "",
+      "publishedAt": "2026-11-30T06:55:10Z"
+    },
+    {
+      "category": "Sports",
+      "source": "ESPN",
+      "title": "Macdonald noncommittal on Darnold: Need to 'figure out what's best for our team'",
+      "summary": "The Seahawks coach sounded like he could be approaching the end of his rope after Sam Darnold was sacked nine times and threw two more picks in Sunday's loss.",
+      "url": "https://www.espn.com/nfl/story/_/id/50641591/macdonald-noncommittal-darnold-remaining-seahawks-qb",
+      "imageUrl": "",
+      "publishedAt": "2026-11-30T06:55:10Z"
+    },
+    {
+      "category": "Sports",
+      "source": "ESPN",
+      "title": "Sources: Padres add Suzuki, Bieber, Abreu, keep King, France in free agent flurry",
+      "summary": "The Padres signed OF Seiya Suzuki, starting pitchers Michael King and Shane Bieber, 1B Ty France and setup man Bryan Abreu, sources told ESPN.",
+      "url": "https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry",
+      "imageUrl": "",
+      "publishedAt": "2026-11-30T06:55:10Z"
+    },
+    {
+      "category": "Sports",
+      "source": "ESPN",
+      "title": "Warriors' Curry targeting Dec. 7 return, wants oblique feeling 'bulletproof'",
+      "summary": "Warriors star Stephen Curry, who has been sidelined because of a torn oblique, said Sunday he is targeting a Dec. 7 return at New Orleans, and if not that, then Dec. 10 at home against Denver.",
+      "url": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans",
+      "imageUrl": "",
+      "publishedAt": "2026-11-30T06:55:10Z"
+    },
+    {
+      "category": "Science & Tech",
+      "source": "BBC Science",
+      "title": "Rail line and roads closed by flooding as heavy rain sweeps in",
+      "summary": "The line between Kilmarnock and Dumfries is closed as a Met Office weather warning is in place.",
+      "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5202/live/a975bae0-ec06-11f1-869f-09f725991889.jpg",
+      "publishedAt": "2026-11-30T11:47:54Z"
     },
     {
       "category": "Science & Tech",
@@ -129,12 +192,12 @@
     },
     {
       "category": "Science & Tech",
-      "source": "BBC Science",
-      "title": "Flood risk and travel warning as heavy rain to hit Scotland",
-      "summary": "The Met Office has issued a warning stretching from the southern coast to the Highlands which comes into force overnight.",
-      "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5202/live/a975bae0-ec06-11f1-869f-09f725991889.jpg",
-      "publishedAt": "2026-11-29T15:53:06Z"
+      "source": "BBC Technology",
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0e8/live/1e985050-ecaa-11f1-99b6-a35a62fa4264.jpg",
+      "publishedAt": "2026-11-30T10:17:10Z"
     },
     {
       "category": "Science & Tech",
@@ -153,19 +216,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg",
       "publishedAt": "2026-11-28T11:35:34Z"
-    },
-    {
-      "category": "Science & Tech",
-      "source": "BBC Technology",
-      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-      "summary": "With an official PC version potentially still months away, fans are getting impatient.",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4da6/live/634898f0-ea88-11f1-99b6-a35a62fa4264.jpg",
-      "publishedAt": "2026-11-28T01:30:50Z"
     }
   ],
-  "feedErrors": [
-    "The Union: HTTP Error 429: Too Many Requests",
-    "ESPN: no element found: line 1, column 0"
-  ]
+  "feedErrors": []
 }
