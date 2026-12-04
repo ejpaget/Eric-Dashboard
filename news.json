@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-03T18:45:34.417232Z",
+  "updatedAt": "2026-12-04T09:54:10.773441Z",
   "stories": [
     {
       "category": "Local",
       "source": "KCRA",
-      "title": "5 people treated after hazardous material spill in Grass Valley - KCRA",
-      "summary": "5 people treated after hazardous material spill in Grass Valley KCRA",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdk51QmhXdmlVS29USVE5RTVUcXRuZjk5b0F2SUFrcmNGMDl6UHM2WkIwRGhQUl9DM0hKVmdSeGphTmdzNzkwcXhSQ1ZLNG5HME5sNGZOSGh4Q2dQZjM2d1FNcDNkdFdVTmZFbkRLRnM0aVdtM3JubmJKekNoRFN6Y3FR?oc=5",
+      "title": "Bear takes tumble going after bird feeder in Grass Valley - KCRA",
+      "summary": "Bear takes tumble going after bird feeder in Grass Valley KCRA",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMkktQlhIXzJITXloZ18tcG9uazFjQzZ4djQzRENiLS16aG1sMktVWGZ3VHJwYTlCZW9mMzdWTUdxc2xGd0ZnV1pSNjZ2MGh3Mng1dy1mR1RxMEZDamd1bWd3Z2N0eEdjYXI5bzNwZEdmT2tseVFNa2F4U1NkSy1kQmJyTV92bWt1NnVwag?oc=5",
       "imageUrl": "",
-      "publishedAt": "2026-11-24T08:00:00Z"
+      "publishedAt": "2026-12-04T07:36:00Z"
     },
     {
       "category": "Local",
@@ -21,21 +21,21 @@
     },
     {
       "category": "Local",
+      "source": "KCRA",
+      "title": "5 people treated after hazardous material spill in Grass Valley - KCRA",
+      "summary": "5 people treated after hazardous material spill in Grass Valley KCRA",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdk51QmhXdmlVS29USVE5RTVUcXRuZjk5b0F2SUFrcmNGMDl6UHM2WkIwRGhQUl9DM0hKVmdSeGphTmdzNzkwcXhSQ1ZLNG5HME5sNGZOSGh4Q2dQZjM2d1FNcDNkdFdVTmZFbkRLRnM0aVdtM3JubmJKekNoRFN6Y3FR?oc=5",
+      "imageUrl": "",
+      "publishedAt": "2026-11-24T08:00:00Z"
+    },
+    {
+      "category": "Local",
       "source": "Nevada County (.gov)",
       "title": "Supervisors Approve $7 Million Grant-Funded Renovation of Grass Valley Veterans Hall - Nevada County (.gov)",
       "summary": "Supervisors Approve $7 Million Grant-Funded Renovation of Grass Valley Veterans Hall Nevada County (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kQVkxSm9mOEdraG5lOGtaS2llS1BiaWI3cTlsdHRtME5pRDZrU3FXc0doVUJBXzlTVjYxTlltT0hrMUs2eGgwOFNaTUZxWUZBZml2SE5xU1JKMEptTXZqQUp4ZHFxakJnTkE?oc=5",
       "imageUrl": "",
       "publishedAt": "2026-08-27T02:44:13Z"
-    },
-    {
-      "category": "Local",
-      "source": "KCRA",
-      "title": "Grass Valley gears up for its 58th annual Cornish Christmas celebration - KCRA",
-      "summary": "Grass Valley gears up for its 58th annual Cornish Christmas celebration KCRA",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdlRiQllKRjdaeGIzbUs3clBpckxsOWJBN3FIR3BnZ0hQNHhRN3Vqc0VfVFdJT1QtUmpmZzQ4LTBvbFpQaS1lUzJYZkVDY3NvSlpIdkJDV292OHpjOG9ha1hfMUJXU2dCVlZDaHAwRVpoSkl0ZmV4NUhHQlk4WWVHdE5HWl82UnM?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-11-25T06:45:00Z"
     },
     {
       "category": "Local",
@@ -58,167 +58,114 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg",
-      "publishedAt": "2026-12-03T14:55:41Z"
+      "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+      "summary": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b542/live/07a81670-efc8-11f1-99a1-253766e7ad8b.jpg",
+      "publishedAt": "2026-12-04T09:21:24Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Record-breaking El Niño pushes global temperatures to new heights",
-      "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
-      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg",
-      "publishedAt": "2026-12-03T09:49:12Z"
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
+      "publishedAt": "2026-12-04T07:16:32Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
-      "publishedAt": "2026-12-03T16:49:43Z"
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+      "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
+      "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg",
+      "publishedAt": "2026-12-04T04:38:48Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-      "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
-      "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6e8/live/4f27e000-eee9-11f1-af3f-872a6c69bb08.jpg",
-      "publishedAt": "2026-12-03T16:46:35Z"
+      "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+      "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg",
+      "publishedAt": "2026-12-04T07:12:22Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Race to form new Israeli governing coalition hit by ultimatum",
-      "summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
-      "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64df/live/76eea8e0-ef15-11f1-99b6-a35a62fa4264.jpg",
-      "publishedAt": "2026-12-03T13:51:18Z"
+      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b65/live/158f41d0-ef9d-11f1-9475-63e4841fc6c1.jpg",
+      "publishedAt": "2026-12-04T04:22:31Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
-      "summary": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
-      "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f78/live/e3bdd240-eedc-11f1-9070-231887bae8fd.jpg",
-      "publishedAt": "2026-12-03T10:41:17Z"
-    },
-    {
-      "category": "Sports",
-      "source": "ESPN",
-      "title": "The impact the lockout has on the free agent market -- and best fits for those left",
-      "summary": "Didn't sign by Dec. 1? Here's what could be in store whenever baseball returns.",
-      "url": "https://www.espn.com/mlb/story/_/id/50647164/lockout-impact-remaining-free-agents-market",
-      "imageUrl": "",
-      "publishedAt": "2026-12-03T18:23:28Z"
-    },
-    {
-      "category": "Sports",
-      "source": "ESPN",
-      "title": "Sorry, baseball fans, the lockout is here and it's going to last a while",
-      "summary": "Struggling to find reason for optimism in baseball's ugly labor battle? So are we.",
-      "url": "https://www.espn.com/mlb/story/_/id/50654055/negotiations-ugly-battle-mlb-lockout-2026",
-      "imageUrl": "",
-      "publishedAt": "2026-12-03T18:23:27Z"
-    },
-    {
-      "category": "Sports",
-      "source": "ESPN",
-      "title": "Sources: Kings fire Christie after NBA-worst 2-19 start to season",
-      "summary": "The Kings, who have the NBA's worst record at 2-19, have fired head coach Doug Christie, with Mike Woodson assuming the role of interim head coach.",
-      "url": "https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season",
-      "imageUrl": "",
-      "publishedAt": "2026-12-03T17:41:00Z"
-    },
-    {
-      "category": "Sports",
-      "source": "ESPN",
-      "title": "Sources: Suns trading Green to Pelicans for Murray",
-      "summary": "The Suns are trading Jalen Green to the Pelicans for Dejounte Murray, a second-round pick and a second-round swap, sources told ESPN.",
-      "url": "https://www.espn.com/nba/story/_/id/50670615/sources-suns-trading-jalen-green-pels-dejounte-murray",
-      "imageUrl": "",
-      "publishedAt": "2026-12-03T17:41:00Z"
-    },
-    {
-      "category": "Sports",
-      "source": "ESPN",
-      "title": "Giants' Thibodeaux: Juszczyk broke 'code' by airing trash talk",
-      "summary": "Giants linebacker Kayvon Thibodeaux says Kyle Juszczyk didn't follow the code by going public with what happened at the end of the Seahawks-49ers game.",
-      "url": "https://www.espn.com/nfl/story/_/id/50675017/giants-thibodeaux-juszczyk-broke-code-airing-trash-talk",
-      "imageUrl": "",
-      "publishedAt": "2026-12-03T17:41:00Z"
-    },
-    {
-      "category": "Sports",
-      "source": "ESPN",
-      "title": "Florida women's hoops coach: Dismissed players failed to uphold 'standards'",
-      "summary": "Florida women's basketball coach Tammi Reiss defended her decision to dismiss three players, saying \"expectations, standards and culture\" were not upheld.",
-      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50670472/florida-coach-cites-culture-standards-decision-dismiss-players",
-      "imageUrl": "",
-      "publishedAt": "2026-12-03T17:41:00Z"
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
+      "publishedAt": "2026-12-04T01:41:18Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Science",
-      "title": "Unusual yellow warning for fog could cause longer journey times",
-      "summary": "The weather warning covers most of the central belt and is expected to last until 06:00 on Friday.",
-      "url": "https://www.bbc.co.uk/news/articles/cqr7gj95rxp8o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2be/live/7e70dd20-ef3f-11f1-8877-c55f6d31b950.jpg",
-      "publishedAt": "2026-12-03T18:34:15Z"
+      "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
+      "summary": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
+      "url": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/079d/live/b9c56fa0-eeed-11f1-943d-5d73e9e65b0c.jpg",
+      "publishedAt": "2026-12-04T06:28:28Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Science",
-      "title": "Farmers could be 'legally exposed' unless water pollution rules approved",
-      "summary": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.",
-      "url": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4687/live/fb477c30-ef0f-11f1-bd44-5519a705eaf5.jpg",
-      "publishedAt": "2026-12-03T17:14:10Z"
+      "title": "The survivor who still can't go home 100 days after Nepal flood",
+      "summary": "Laxmi Pandey and her family were filmed huddled on their balcony during the flood that swept through the Nepal-Tibet border in August.",
+      "url": "https://www.bbc.co.uk/news/videos/cm2d975e95wgo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd9c/live/cc90bb70-ef52-11f1-a094-5fdc692f3e33.png",
+      "publishedAt": "2026-12-04T06:01:06Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Science",
-      "title": "The project mapping out NI's coastlines for future generations",
-      "summary": "The Coastal Monitoring and Adaptation Planning (CMAP) project aims to protect NI's coasts.",
-      "url": "https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5547/live/8d6f4610-ef2e-11f1-99b6-a35a62fa4264.jpg",
-      "publishedAt": "2026-12-03T15:32:30Z"
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
+      "publishedAt": "2026-12-04T01:41:18Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Technology",
-      "title": "What is the threat to online security and how worried should we be?",
-      "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da62/live/d7b90700-eefd-11f1-a5b4-fff2d6983830.jpg",
-      "publishedAt": "2026-12-03T17:33:59Z"
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg",
+      "publishedAt": "2026-12-04T09:37:17Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Technology",
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg",
-      "publishedAt": "2026-12-03T14:55:41Z"
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
+      "publishedAt": "2026-12-04T07:16:32Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Technology",
-      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-      "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg",
-      "publishedAt": "2026-12-03T09:48:56Z"
+      "title": "Why people see totally different social media comments",
+      "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg",
+      "publishedAt": "2026-12-04T00:14:54Z"
     }
   ],
   "feedErrors": [
-    "The Union: HTTP Error 429: Too Many Requests"
+    "The Union: HTTP Error 429: Too Many Requests",
+    "ESPN: no element found: line 1, column 0"
   ]
 }
