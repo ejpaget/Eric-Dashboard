@@ -1,59 +1,122 @@
 {
-  "updatedAt": "2026-12-06T08:46:04.884749Z",
+  "updatedAt": "2026-12-06T17:48:18.864968Z",
   "stories": [
     {
+      "category": "Local",
+      "source": "The Union",
+      "title": "HolidayVibe Maldives Launches Liveaboard Finder for Diving, Snorkelling, Surfing and Private Yacht Charters",
+      "summary": "",
+      "url": "https://www.theunion.com/online_features/press_releases/holidayvibe-maldives-launches-liveaboard-finder-for-diving-snorkelling-surfing-and-private-yacht-charters/article_e0e278ce-d1ee-53b1-80bd-169f3a401e22.html",
+      "imageUrl": "",
+      "publishedAt": "2026-12-05T22:35:03Z"
+    },
+    {
+      "category": "Local",
+      "source": "The Union",
+      "title": "Jaspal Singh Mahal Shares Patient Success Story on New Website, Showing How Measured Progress Helps People Move From Chronic Pain to Strength",
+      "summary": "",
+      "url": "https://www.theunion.com/online_features/press_releases/jaspal-singh-mahal-shares-patient-success-story-on-new-website-showing-how-measured-progress-helps/article_fc117762-ad1b-5dee-b46e-8ad31f35e696.html",
+      "imageUrl": "",
+      "publishedAt": "2026-12-05T22:15:03Z"
+    },
+    {
+      "category": "Local",
+      "source": "The Union",
+      "title": "Jaspal Mahal Unveils Holistic Rehab Model on New Website, Aiming to Take Patients Beyond Recovery to Peak Performance",
+      "summary": "",
+      "url": "https://www.theunion.com/online_features/press_releases/jaspal-mahal-unveils-holistic-rehab-model-on-new-website-aiming-to-take-patients-beyond-recovery/article_5b909d08-780f-5f8c-9b8b-93d85add2476.html",
+      "imageUrl": "",
+      "publishedAt": "2026-12-05T22:15:03Z"
+    },
+    {
+      "category": "Local",
+      "source": "The Union",
+      "title": "Jaspal Singh Mahal Shares Advice on Leadership: Lessons From Training a Team of Personal Trainers at Penn State",
+      "summary": "",
+      "url": "https://www.theunion.com/online_features/press_releases/jaspal-singh-mahal-shares-advice-on-leadership-lessons-from-training-a-team-of-personal-trainers/article_8aa5dca3-db28-502c-853d-81d4f7825eaa.html",
+      "imageUrl": "",
+      "publishedAt": "2026-12-05T22:05:04Z"
+    },
+    {
+      "category": "Local",
+      "source": "The Union",
+      "title": "LivU Explains How EU Users Can Appeal Moderation Decisions",
+      "summary": "",
+      "url": "https://www.theunion.com/online_features/press_releases/livu-explains-how-eu-users-can-appeal-moderation-decisions/article_caa7a2a9-c88e-59d8-b86a-6cd35c0624bb.html",
+      "imageUrl": "",
+      "publishedAt": "2026-12-05T22:05:04Z"
+    },
+    {
+      "category": "Local",
+      "source": "The Union",
+      "title": "Eleven Working Ministries Take Oath in Cotabato City as Sultan Kudarat VI Launches New Governance Era",
+      "summary": "",
+      "url": "https://www.theunion.com/online_features/press_releases/eleven-working-ministries-take-oath-in-cotabato-city-as-sultan-kudarat-vi-launches-new-governance/article_d853049c-c5d6-5522-9b1e-8cd67ae006a8.html",
+      "imageUrl": "",
+      "publishedAt": "2026-12-05T21:20:01Z"
+    },
+    {
       "category": "World",
       "source": "BBC News",
-      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-      "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c88/live/2eb74670-f165-11f1-8477-69f8b8f099c0.jpg",
+      "publishedAt": "2026-12-06T10:51:18Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "summary": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4233/live/053047a0-f194-11f1-a094-5fdc692f3e33.jpg",
+      "publishedAt": "2026-12-06T16:08:49Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg",
+      "publishedAt": "2026-12-06T16:45:33Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
       "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg",
-      "publishedAt": "2026-12-06T08:13:55Z"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg",
+      "publishedAt": "2026-12-06T12:17:02Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
-      "publishedAt": "2026-12-05T21:48:29Z"
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35ff/live/0ed2dac0-f185-11f1-b8ec-f71800d56289.jpg",
+      "publishedAt": "2026-12-06T16:45:42Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Surfer dies in shark attack in eastern Australia",
-      "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
-      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg",
-      "publishedAt": "2026-12-06T03:04:45Z"
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "summary": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
+      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7d73/live/01c5a560-f194-11f1-b30f-27f96ceff6c8.jpg",
+      "publishedAt": "2026-12-06T17:18:09Z"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-      "publishedAt": "2026-12-06T03:21:21Z"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg",
-      "publishedAt": "2026-12-05T10:04:08Z"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-      "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg",
-      "publishedAt": "2026-12-05T20:46:13Z"
+      "category": "Science & Tech",
+      "source": "BBC Science",
+      "title": "Five celestial events to look out for this winter",
+      "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
+      "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/870c/live/c42ddfc0-eb39-11f1-b514-bbaea63b50f5.jpg",
+      "publishedAt": "2026-12-06T09:49:06Z"
     },
     {
       "category": "Science & Tech",
@@ -75,21 +138,12 @@
     },
     {
       "category": "Science & Tech",
-      "source": "BBC Science",
-      "title": "Five celestial events to look out for this winter",
-      "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
-      "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/870c/live/c42ddfc0-eb39-11f1-b514-bbaea63b50f5.jpg",
-      "publishedAt": "2026-12-06T00:49:54Z"
-    },
-    {
-      "category": "Science & Tech",
       "source": "BBC Technology",
       "title": "Hits, misses and hidden gems - the games that made 2026",
       "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
       "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg",
-      "publishedAt": "2026-12-06T00:37:46Z"
+      "publishedAt": "2026-12-06T10:17:43Z"
     },
     {
       "category": "Science & Tech",
@@ -111,8 +165,6 @@
     }
   ],
   "feedErrors": [
-    "The Union: HTTP Error 429: Too Many Requests",
-    "Google News local results: HTTP Error 429: Too Many Requests",
     "ESPN: no element found: line 1, column 0"
   ]
 }
