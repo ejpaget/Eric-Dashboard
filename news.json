@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:55:31.844972Z",
+  "updatedAt": "2026-12-06T00:54:59.006260Z",
   "stories": [
     {
       "category": "Local",
@@ -58,11 +58,20 @@
     {
       "category": "World",
       "source": "BBC News",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+      "publishedAt": "2026-12-05T21:48:29Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-      "publishedAt": "2026-12-05T18:08:07Z"
+      "publishedAt": "2026-12-05T23:09:51Z"
     },
     {
       "category": "World",
@@ -76,92 +85,101 @@
     {
       "category": "World",
       "source": "BBC News",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg",
+      "publishedAt": "2026-12-05T20:46:13Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
       "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
-      "publishedAt": "2026-12-05T12:28:39Z"
+      "publishedAt": "2026-12-05T19:04:15Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Highway tunnel fire in China kills 26, state media reports",
-      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg",
-      "publishedAt": "2026-12-05T06:05:38Z"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg",
-      "publishedAt": "2026-12-05T03:48:08Z"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
-      "publishedAt": "2026-12-05T10:59:40Z"
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg",
+      "publishedAt": "2026-12-05T18:55:01Z"
     },
     {
       "category": "Sports",
       "source": "ESPN",
-      "title": "Manchester United match kicks off after 95-minute, protest-forced delay",
-      "summary": "Manchester United's Premier League clash with Coventry on Saturday has been delayed, the club has confirmed, as protesting United fans have been preventing players and staff from leaving their Carrington training base.",
-      "url": "https://www.espn.com/soccer/story/_/id/50691496/man-united-carrington-protest-coventry-premier-league",
+      "title": "Wake wins ACC title, makes case for top-4 CFP seed: 'You've got to respect us now'",
+      "summary": "Wake Forest took advantage of a failed fake field goal attempt by Miami to beat the Hurricanes 34-31 and win the ACC championship Saturday for a berth in the College Football Playoff.",
+      "url": "https://www.espn.com/college-football/story/_/id/50694783/wake-forest-battles-back-upset-miami-acc-title",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:47:35Z"
+      "publishedAt": "2026-12-06T00:34:28Z"
     },
     {
       "category": "Sports",
       "source": "ESPN",
-      "title": "Sources: Chargers QB Herbert set to return against Buccaneers",
-      "summary": "Chargers quarterback Justin Herbert will start Sunday's game against the Buccaneers, sources told ESPN and NFL Network.",
-      "url": "https://www.espn.com/nfl/story/_/id/50693557/sources-chargers-qb-herbert-return-buccaneers",
+      "title": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
+      "summary": "Saints quarterback Tyler Shough was fined $50,000 by the NFL this week for taking a knee instead of leaving the playing field after injuring his shoulder in what the league determined was an attempt to delay the game, according to sources.",
+      "url": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:49:14Z"
+      "publishedAt": "2026-12-06T00:34:28Z"
     },
     {
       "category": "Sports",
       "source": "ESPN",
-      "title": "Patriots to activate WR Doubs (scapula), source says",
-      "summary": "The Patriots plan to activate wide receiver Romeo Doubs from injured reserve ahead of Sunday's showdown against the Bills, a source told ESPN's Jeremy Fowler.",
-      "url": "https://www.espn.com/nfl/story/_/id/50693720/patriots-activate-wr-romeo-doubs-scapula-source-says",
+      "title": "'Felt we had it': Cristobal defends fake field goal try after Miami falls to Wake",
+      "summary": "Miami coach Mario Cristobal defended his decision to go for a fake field goal with the ACC championship game tied in the fourth quarter Saturday, a move that cost the Hurricanes in a 34-31 loss to Wake Forest, telling reporters after \"we felt we had it.\"",
+      "url": "https://www.espn.com/college-football/story/_/id/50696252/mario-cristobal-defends-fake-field-goal-try-miami-loss",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:49:14Z"
+      "publishedAt": "2026-12-06T00:34:28Z"
     },
     {
       "category": "Sports",
       "source": "ESPN",
-      "title": "Commanders not adding Aiyuk off practice squad this week, sources say",
-      "summary": "Commanders wide receiver Brandon Aiyuk won't be signed off the practice squad in time for Sunday's game at Tennessee, sources told ESPN's Adam Schefter.",
-      "url": "https://www.espn.com/nfl/story/_/id/50693361/sources-commanders-not-adding-brandon-aiyuk-practice-squad",
+      "title": "FSU hires Ohio State assistant Guerreri, Cowboys assistant Uzo-Diribe as DCs",
+      "summary": "Florida State hired Ohio State assistant Matt Guerreri as defensive coordinator and Dallas Cowboys assistant Chidera Uzo-Diribe as co-defensive coordinator.",
+      "url": "https://www.espn.com/college-football/story/_/id/50696079/fsu-hires-ohio-state-guerreri-cowboys-uzu-diribe-co-dcs",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:47:34Z"
+      "publishedAt": "2026-12-06T00:34:28Z"
     },
     {
       "category": "Sports",
       "source": "ESPN",
-      "title": "Sources: Texas getting star pass rusher Simmons back for SEC title game",
-      "summary": "Texas star pass rusher Colin Simmons is expected to return for the SEC championship game, while Georgia running back Nate Frazier is considered a game-time decision, sources told ESPN.",
-      "url": "https://www.espn.com/college-football/story/_/id/50692353/sources-texas-colin-simmons-set-play-sec-title-game",
+      "title": "Seahawks rookie RB Price to miss rest of season after tearing ACL in practice",
+      "summary": "Seahawks rookie running back Jadarian Price will miss the rest of the season after suffering what head coach Mike Macdonald called a fluke injury to his ACL in practice.",
+      "url": "https://www.espn.com/nfl/story/_/id/50694733/source-seahawks-rookie-rb-jadarian-price-torn-acl",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:47:34Z"
+      "publishedAt": "2026-12-06T00:34:28Z"
     },
     {
       "category": "Sports",
       "source": "ESPN",
-      "title": "Jags sign safety Bates to 3-year, $66M extension",
-      "summary": "The Jaguars have signed safety Jessie Bates III to a three-year contract extension worth $66 million, Bates' agent told ESPN's Adam Schefter.",
-      "url": "https://www.espn.com/nfl/story/_/id/50692102/jaguars-sign-safety-jessie-bates-3-year-66m-extension",
+      "title": "No. 7 Cards lose second straight to Michigan, see Trimble exit with ankle injury",
+      "summary": "The Cardinals ended a rough week by getting dominated by defending national champion Michigan and seeing Seth Trimble exit with an ankle injury.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured",
       "imageUrl": "",
-      "publishedAt": "2026-12-05T18:49:14Z"
+      "publishedAt": "2026-12-06T00:34:28Z"
+    },
+    {
+      "category": "Science & Tech",
+      "source": "BBC Science",
+      "title": "Five celestial events to look out for this winter",
+      "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
+      "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/870c/live/c42ddfc0-eb39-11f1-b514-bbaea63b50f5.jpg",
+      "publishedAt": "2026-12-06T00:49:54Z"
+    },
+    {
+      "category": "Science & Tech",
+      "source": "BBC Science",
+      "title": "Meet the goats soft-launching Scottish-grown cashmere",
+      "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
+      "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92cf/live/21cd1f00-ed7a-11f1-b51d-fbf7c298adc7.jpg",
+      "publishedAt": "2026-12-05T22:37:56Z"
     },
     {
       "category": "Science & Tech",
@@ -174,21 +192,21 @@
     },
     {
       "category": "Science & Tech",
-      "source": "BBC Science",
-      "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
-      "summary": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.",
-      "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7fe/live/f138ff70-eff0-11f1-a094-5fdc692f3e33.jpg",
-      "publishedAt": "2026-12-04T14:52:51Z"
+      "source": "BBC Technology",
+      "title": "Hits, misses and hidden gems - the games that made 2026",
+      "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg",
+      "publishedAt": "2026-12-06T00:37:46Z"
     },
     {
       "category": "Science & Tech",
-      "source": "BBC Science",
-      "title": "'I can't go home', Nepal flood survivor recalls",
-      "summary": "Laxmi Pandey told BBC Verify she believed she would die as floodwaters swept around her family's home.",
-      "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28f6/live/286950f0-efd1-11f1-99b6-a35a62fa4264.png",
-      "publishedAt": "2026-12-04T11:37:49Z"
+      "source": "BBC Technology",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+      "publishedAt": "2026-12-05T20:56:26Z"
     },
     {
       "category": "Science & Tech",
@@ -198,24 +216,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
       "publishedAt": "2026-12-05T10:59:40Z"
-    },
-    {
-      "category": "Science & Tech",
-      "source": "BBC Technology",
-      "title": "Anthropic investor warns of 'human extinction' threat from AI",
-      "summary": "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must take steps to regulate it.",
-      "url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/83f0/live/aee783f0-f089-11f1-99b6-a35a62fa4264.jpg",
-      "publishedAt": "2026-12-05T09:14:54Z"
-    },
-    {
-      "category": "Science & Tech",
-      "source": "BBC Technology",
-      "title": "Meet the face behind a viral AI chatbot",
-      "summary": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times.",
-      "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41c1/live/5e5bbc70-f07b-11f1-a094-5fdc692f3e33.png",
-      "publishedAt": "2026-12-05T07:48:33Z"
     }
   ],
   "feedErrors": []
