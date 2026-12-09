@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:44:45.256441Z",
+  "updatedAt": "2026-12-09T04:42:41.778806Z",
   "stories": [
     {
       "category": "Local",
@@ -9,6 +9,15 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMkktQlhIXzJITXloZ18tcG9uazFjQzZ4djQzRENiLS16aG1sMktVWGZ3VHJwYTlCZW9mMzdWTUdxc2xGd0ZnV1pSNjZ2MGh3Mng1dy1mR1RxMEZDamd1bWd3Z2N0eEdjYXI5bzNwZEdmT2tseVFNa2F4U1NkSy1kQmJyTV92bWt1NnVwag?oc=5",
       "imageUrl": "",
       "publishedAt": "2026-12-04T07:36:00Z"
+    },
+    {
+      "category": "Local",
+      "source": "YubaNet",
+      "title": "Happening Now – December 2026 - YubaNet",
+      "summary": "Happening Now – December 2026 YubaNet",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9oc2pzcm0xTzFQM2FwTlpqMFNxN0J6M1VlejljMnQxaFVJT3g1ZXRRenpodE1hYnJMOXRtTXZtNzBka0g2dWJiSg?oc=5",
+      "imageUrl": "",
+      "publishedAt": "2026-12-01T13:59:20Z"
     },
     {
       "category": "Local",
@@ -45,15 +54,6 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMjZQbzRxR2xkR09vZERDM3duQzItQ3lNT1B2VUNiNUlqVFRVMWRtSzdNX2w3UV9qM1M2TUtkVWtLOUJEMkRicG1kM3IxNC0yRUFydUsxZ3NwN3c2VG92dGRUelpnTWw1OXFycmlla1ZIa2VOX19hSzhSc2podlc3REFHTQ?oc=5",
       "imageUrl": "",
       "publishedAt": "2026-12-04T03:57:05Z"
-    },
-    {
-      "category": "Local",
-      "source": "CBS News",
-      "title": "2 arrested in connection with fatal Grass Valley hit-and-run crash - CBS News",
-      "summary": "2 arrested in connection with fatal Grass Valley hit-and-run crash CBS News",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN0E1SVotbkVoMjBTSkVUc3dlcDh1STRlejZDT0oyd1J3V05GaEM5dEJQOGw2QWRUWnVSU3NSa29NTVFTeUhIX0pJc3FCRDNGWVF4Mnczc0g1SC1KLXlUMUZPUHB2R1R1WEJ1b0s1NGVJLXF6ZFFKWWg0Q1ZLdTFvOWQtYzdkTWlJY2xTRjRpN2VRWUE?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-11-18T08:00:00Z"
     },
     {
       "category": "World",
@@ -112,6 +112,24 @@
     {
       "category": "Science & Tech",
       "source": "BBC Science",
+      "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+      "summary": "Water pollution tests carried out along the Thames show E.coli spikes over the last year.",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05ee/live/cc7d2460-f32c-11f1-bdf3-0bcad70d3196.jpg",
+      "publishedAt": "2026-12-09T01:21:51Z"
+    },
+    {
+      "category": "Science & Tech",
+      "source": "BBC Science",
+      "title": "A resurgence for the soap that grows on trees",
+      "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc94/live/e2d6b600-e8db-11f1-a094-5fdc692f3e33.jpg",
+      "publishedAt": "2026-12-09T00:00:08Z"
+    },
+    {
+      "category": "Science & Tech",
+      "source": "BBC Science",
       "title": "Why are data centres such a big deal in Scotland?",
       "summary": "At least 21 huge data centres are planned in Scotland, causing significant concern for campaigners.",
       "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
@@ -120,48 +138,30 @@
     },
     {
       "category": "Science & Tech",
-      "source": "BBC Science",
-      "title": "AI told the BBC how to build and detonate a bomb",
-      "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
-      "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d723/live/54580440-f300-11f1-99b6-a35a62fa4264.jpg",
-      "publishedAt": "2026-12-08T15:35:55Z"
-    },
-    {
-      "category": "Science & Tech",
-      "source": "BBC Science",
-      "title": "AI told the BBC how to build and detonate a bomb",
-      "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
-      "url": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5582/live/55698110-f24c-11f1-99b6-a35a62fa4264.jpg",
-      "publishedAt": "2026-12-07T23:02:57Z"
+      "source": "BBC Technology",
+      "title": "Cyber-attack shuts online operations of Australia's largest supermarket",
+      "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+      "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b8/live/2dd8f0a0-f363-11f1-b3e1-198a8e1c93b8.jpg",
+      "publishedAt": "2026-12-09T02:45:21Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Technology",
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad6f/live/c5c01b70-f32f-11f1-99b6-a35a62fa4264.jpg",
-      "publishedAt": "2026-12-08T17:47:05Z"
+      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/731a/live/ccf61890-f366-11f1-b5f2-afd0b4b64059.jpg",
+      "publishedAt": "2026-12-09T01:52:49Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Technology",
-      "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
-      "summary": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.",
-      "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c42/live/2f310430-f32f-11f1-bdf3-0bcad70d3196.jpg",
-      "publishedAt": "2026-12-08T17:14:28Z"
-    },
-    {
-      "category": "Science & Tech",
-      "source": "BBC Technology",
-      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-      "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg",
-      "publishedAt": "2026-12-08T11:35:44Z"
+      "title": "A resurgence for the soap that grows on trees",
+      "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc94/live/e2d6b600-e8db-11f1-a094-5fdc692f3e33.jpg",
+      "publishedAt": "2026-12-09T00:00:08Z"
     }
   ],
   "feedErrors": [
