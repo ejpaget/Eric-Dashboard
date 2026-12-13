@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-13T01:31:06.471252Z",
+  "updatedAt": "2026-12-13T14:58:57.899149Z",
   "stories": [
-    {
-      "category": "Local",
-      "source": "KCRA",
-      "title": "Bear takes tumble going after bird feeder in Grass Valley - KCRA",
-      "summary": "Bear takes tumble going after bird feeder in Grass Valley KCRA",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMkktQlhIXzJITXloZ18tcG9uazFjQzZ4djQzRENiLS16aG1sMktVWGZ3VHJwYTlCZW9mMzdWTUdxc2xGd0ZnV1pSNjZ2MGh3Mng1dy1mR1RxMEZDamd1bWd3Z2N0eEdjYXI5bzNwZEdmT2tseVFNa2F4U1NkSy1kQmJyTV92bWt1NnVwag?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-12-04T07:36:00Z"
-    },
     {
       "category": "Local",
       "source": "Legacy | Obituary",
@@ -18,6 +9,15 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQjRoazcxdnlwZlFVc3FBYU1fOWkzdzY4YV85Y2lEdnZHZHJiTXpycG9XcGtjeTIybk0zWUZBU1JUOUpJZVM5VGRhT2xvUE95ZGxHNUZjTkg3d2c1QTdZTW1CSWdMQTRWZ2o3cGpvU0U2UDhTdkFHckpfTmsxdG5ub1h6YWlUMDVBQWdXOQ?oc=5",
       "imageUrl": "",
       "publishedAt": "2026-12-11T11:47:49Z"
+    },
+    {
+      "category": "Local",
+      "source": "KCRA",
+      "title": "Bear takes tumble going after bird feeder in Grass Valley - KCRA",
+      "summary": "Bear takes tumble going after bird feeder in Grass Valley KCRA",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMkktQlhIXzJITXloZ18tcG9uazFjQzZ4djQzRENiLS16aG1sMktVWGZ3VHJwYTlCZW9mMzdWTUdxc2xGd0ZnV1pSNjZ2MGh3Mng1dy1mR1RxMEZDamd1bWd3Z2N0eEdjYXI5bzNwZEdmT2tseVFNa2F4U1NkSy1kQmJyTV92bWt1NnVwag?oc=5",
+      "imageUrl": "",
+      "publishedAt": "2026-12-04T07:36:00Z"
     },
     {
       "category": "Local",
@@ -39,15 +39,6 @@
     },
     {
       "category": "Local",
-      "source": "CBS News",
-      "title": "2 arrested in connection with fatal Grass Valley hit-and-run crash - CBS News",
-      "summary": "2 arrested in connection with fatal Grass Valley hit-and-run crash CBS News",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN0E1SVotbkVoMjBTSkVUc3dlcDh1STRlejZDT0oyd1J3V05GaEM5dEJQOGw2QWRUWnVSU3NSa29NTVFTeUhIX0pJc3FCRDNGWVF4Mnczc0g1SC1KLXlUMUZPUHB2R1R1WEJ1b0s1NGVJLXF6ZFFKWWg0Q1ZLdTFvOWQtYzdkTWlJY2xTRjRpN2VRWUE?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-11-18T08:00:00Z"
-    },
-    {
-      "category": "Local",
       "source": "Sacramento Bee",
       "title": "CHP searches for driver in fatal hit-and-run crash near Grass Valley - Sacramento Bee",
       "summary": "CHP searches for driver in fatal hit-and-run crash near Grass Valley Sacramento Bee",
@@ -56,31 +47,31 @@
       "publishedAt": "2026-11-12T08:00:00Z"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg",
-      "publishedAt": "2026-12-12T21:08:28Z"
+      "category": "Local",
+      "source": "CBS News",
+      "title": "2 arrested in connection with fatal Grass Valley hit-and-run crash - CBS News",
+      "summary": "2 arrested in connection with fatal Grass Valley hit-and-run crash CBS News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN0E1SVotbkVoMjBTSkVUc3dlcDh1STRlejZDT0oyd1J3V05GaEM5dEJQOGw2QWRUWnVSU3NSa29NTVFTeUhIX0pJc3FCRDNGWVF4Mnczc0g1SC1KLXlUMUZPUHB2R1R1WEJ1b0s1NGVJLXF6ZFFKWWg0Q1ZLdTFvOWQtYzdkTWlJY2xTRjRpN2VRWUE?oc=5",
+      "imageUrl": "",
+      "publishedAt": "2026-11-18T08:00:00Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-      "summary": "A number of people are dead and hundreds injured, local officials say.",
-      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c57/live/a1d117d0-f61f-11f1-a11e-7d1d67700488.jpg",
-      "publishedAt": "2026-12-12T11:33:13Z"
+      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+      "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22c/live/d0377320-f6e3-11f1-a177-cdd300155b36.jpg",
+      "publishedAt": "2026-12-13T10:38:08Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-      "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
-      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b761/live/43d8cad0-f64a-11f1-a11e-7d1d67700488.jpg",
-      "publishedAt": "2026-12-12T19:36:43Z"
+      "title": "What we know about the deadly Serbia factory blast",
+      "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a333/live/26ccfa20-f6e4-11f1-a177-cdd300155b36.jpg",
+      "publishedAt": "2026-12-13T06:34:05Z"
     },
     {
       "category": "World",
@@ -94,47 +85,56 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "500 applications and no luck: A top student's battle to find a job in China",
-      "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
-      "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg",
-      "publishedAt": "2026-12-12T22:59:55Z"
+      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+      "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f30c/live/4b0efbc0-f691-11f1-8bfd-71fd1cda83ea.jpg",
+      "publishedAt": "2026-12-13T03:36:30Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Belgium's prime minister resigns after failed budget negotiations",
-      "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
-      "publishedAt": "2026-12-12T19:03:04Z"
+      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+      "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
+      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png",
+      "publishedAt": "2026-12-13T11:33:40Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+      "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
+      "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e2e9/live/176e4b70-f5c6-11f1-a11e-7d1d67700488.jpg",
+      "publishedAt": "2026-12-13T04:13:21Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Science",
-      "title": "Rare bats get £260,000 home renovation to protect species",
-      "summary": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6955/live/b624a880-f49b-11f1-8195-9b194497d3ab.png",
-      "publishedAt": "2026-12-12T07:12:44Z"
-    },
-    {
-      "category": "Science & Tech",
-      "source": "BBC Science",
-      "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
+      "title": "Geminid meteor shower to peak overnight in one of the most active displays of the year",
       "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
       "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/55d6/live/af6a2f60-f595-11f1-8195-9b194497d3ab.jpg",
-      "publishedAt": "2026-12-11T17:06:23Z"
+      "publishedAt": "2026-12-13T13:57:23Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Science",
-      "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
-      "summary": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.",
-      "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bc1/live/937bcdc0-f54c-11f1-a3b0-edb0cfb0b68a.jpg",
-      "publishedAt": "2026-12-11T06:02:24Z"
+      "title": "Rare species of spider found in Wales for the first time",
+      "summary": "A Rosser's sac spider has been found for the first time in Wales at Crymlyn Bog wetlands.",
+      "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2bd/live/cba98f40-f572-11f1-9d6e-911d62292df9.jpg",
+      "publishedAt": "2026-12-13T12:50:20Z"
+    },
+    {
+      "category": "Science & Tech",
+      "source": "BBC Science",
+      "title": "Escaped tiger recaptured alive in India after a week on loose",
+      "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/632f/live/8acd1ec0-f693-11f1-8f90-d52a49eac251.jpg",
+      "publishedAt": "2026-12-13T02:25:54Z"
     },
     {
       "category": "Science & Tech",
