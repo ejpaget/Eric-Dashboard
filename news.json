@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-17T14:16:25.091450Z",
+  "updatedAt": "2026-12-17T19:15:55.903830Z",
   "stories": [
+    {
+      "category": "Local",
+      "source": "The Union",
+      "title": "For young and old: The story of Donation Day and the parade",
+      "summary": "In the early 1800s, over 200 years ago, our towns of Grass Valley and Nevada City didn’t exist. There were no roads, no stores, no cars, no mines. It was a wide open space on which the Native American Indians…",
+      "url": "https://www.theunion.com/entertainment/for-young-and-old-the-story-of-donation-day-and-the-parade/article_1c04d98e-a6d3-473b-8890-070aea75c3fc.html",
+      "imageUrl": "https://bloximages.chicago2.vip.townnews.com/theunion.com/content/tncms/assets/v3/editorial/0/d1/0d13a6c2-94c1-405f-9981-c6c5eebad51b/6945f4b9c4dec.image.jpg?resize=300%2C169",
+      "publishedAt": "2026-12-17T17:20:00Z"
+    },
     {
       "category": "Local",
       "source": "The Union",
@@ -47,121 +56,67 @@
       "publishedAt": "2026-12-17T10:45:00Z"
     },
     {
-      "category": "Local",
-      "source": "The Union",
-      "title": "Jinnae Anderson: Building the bond in the early years",
-      "summary": "We were lucky to meet up with our 2-year-old neighbor, Leah, and her mom yesterday during our neighborhood walk. Little Leah is still getting to know me and is a little wary. So, interspersed with our silly exchanges and her…",
-      "url": "https://www.theunion.com/lifestyles/jinnae-anderson-building-the-bond-in-the-early-years/article_4000a695-0ae0-4bc3-9d8d-80f5f8c4530f.html",
-      "imageUrl": "https://bloximages.chicago2.vip.townnews.com/theunion.com/content/tncms/assets/v3/editorial/2/be/2be515c0-f614-4fad-9ce9-278d3bf8d5c6/6b1ec65c697e9.image.png?resize=300%2C219",
-      "publishedAt": "2026-12-17T10:30:00Z"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
-      "summary": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2026-12-17T14:05:07Z"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "What's in the new Epstein bill and why is Trump trying to block it?",
-      "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
-      "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/053f/live/9edc31c0-fa04-11f1-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2026-12-17T10:59:20Z"
-    },
-    {
       "category": "World",
       "source": "BBC News",
       "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
       "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
       "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/409a/live/1c8687d0-fa12-11f1-83aa-1be806eb3ef7.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26b7/live/b3cd85f0-fa29-11f1-89f2-4ff09550d950.jpg",
       "publishedAt": "2026-12-17T11:20:14Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
-      "publishedAt": "2026-12-17T06:22:05Z"
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5b/live/4d625130-fa2c-11f1-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-17T15:55:52Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
-      "publishedAt": "2026-12-17T14:03:48Z"
+      "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
+      "summary": "US Commerce Secretary Howard Lutnick defended his department against claims it failed to stop Nvidia AI chip smuggling to China during Senate testimony.",
+      "url": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8333/live/5b84fc20-fa47-11f1-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-17T18:36:14Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
       "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
       "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
-      "publishedAt": "2026-12-17T10:58:14Z"
+      "publishedAt": "2026-12-17T14:55:05Z"
     },
     {
-      "category": "Sports",
-      "source": "ESPN",
-      "title": "Grades for the Nuggets-Clippers trade: How much does Aaron Gordon have left?",
-      "summary": "We're grading the biggest NBA trades of the season, including the deal that sent Gordon, Nnaji and picks to the Clippers for Hachimura, Jones and Dunn.",
-      "url": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams",
-      "imageUrl": "",
-      "publishedAt": "2026-12-17T13:22:05Z"
+      "category": "World",
+      "source": "BBC News",
+      "title": "Sicily to offer €500 a month to stop young people leaving",
+      "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/224b/live/890139e0-fa2c-11f1-89f2-4ff09550d950.jpg",
+      "publishedAt": "2026-12-17T15:54:00Z"
     },
     {
-      "category": "Sports",
-      "source": "ESPN",
-      "title": "Nuggets trading Gordon to Clippers for Hachimura, Jones, Dunn",
-      "summary": "The Nuggets are trading Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and a 2032 second-round pick to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn.",
-      "url": "https://www.espn.com/nba/story/_/id/50805584/sources-nuggets-trading-gordon-clippers-three-players",
-      "imageUrl": "",
-      "publishedAt": "2026-12-17T13:57:16Z"
+      "category": "World",
+      "source": "BBC News",
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8809/live/ea58a180-fa2f-11f1-83aa-1be806eb3ef7.jpg",
+      "publishedAt": "2026-12-17T16:38:34Z"
     },
     {
-      "category": "Sports",
-      "source": "ESPN",
-      "title": "Crump-led Duke ends UCLA's 41-game win streak",
-      "summary": "No. 16 Duke earned a 65-56 win over No. 10 UCLA on Wednesday night, ending the Bruins' 41-game winning streak.",
-      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50805154/aaliyah-crump-duke-end-ucla-41-game-winning-streak",
-      "imageUrl": "",
-      "publishedAt": "2026-12-17T13:57:16Z"
-    },
-    {
-      "category": "Sports",
-      "source": "ESPN",
-      "title": "Sources: NBA, union negotiated minimized Kawhi punishment",
-      "summary": "The secretly negotiated agreement not only blindsided the Clippers but eliminated Steve Ballmer's best line of defense, effectively ending the NBA's yearlong investigation once and for all.",
-      "url": "https://www.espn.com/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer",
-      "imageUrl": "",
-      "publishedAt": "2026-12-17T13:57:16Z"
-    },
-    {
-      "category": "Sports",
-      "source": "ESPN",
-      "title": "Ultimate Texas wedge: Rory nearly aces 150-yard shot -- with his putter",
-      "summary": "At the Optum Golf Channel Games, Rory McIlroy delivered arguably one of his greatest shots, nearly holing a 150-yarder -- with a putter.",
-      "url": "https://www.espn.com/golf/story/_/id/50806386/rory-mcilroy-nearly-holes-shot-golf-games-putter",
-      "imageUrl": "",
-      "publishedAt": "2026-12-17T13:57:16Z"
-    },
-    {
-      "category": "Sports",
-      "source": "ESPN",
-      "title": "Ex-MMA champ Overeem to fight fellow kickboxer Zimmerman on Jake Paul undercard",
-      "summary": "Alistair Overeem will face Errol Zimmerman on Dec. 24 in Dubai after his original opponent, Jimi Manuwa, was not medically cleared to compete.",
-      "url": "https://www.espn.com/boxing/story/_/id/50808901/alistair-overeem-fight-errol-zimmerman-jake-paul-undercard",
-      "imageUrl": "",
-      "publishedAt": "2026-12-17T13:57:16Z"
+      "category": "Science & Tech",
+      "source": "BBC Science",
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8809/live/ea58a180-fa2f-11f1-83aa-1be806eb3ef7.jpg",
+      "publishedAt": "2026-12-17T16:38:34Z"
     },
     {
       "category": "Science & Tech",
@@ -180,15 +135,6 @@
       "url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e65/live/9e08bcf0-f987-11f1-857b-116d6e26972c.jpg",
       "publishedAt": "2026-12-17T07:12:25Z"
-    },
-    {
-      "category": "Science & Tech",
-      "source": "BBC Science",
-      "title": "2026 expected to be UK's warmest year on record, Met Office says",
-      "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6345/live/3c05d070-f9ef-11f1-857b-116d6e26972c.jpg",
-      "publishedAt": "2026-12-17T00:51:09Z"
     },
     {
       "category": "Science & Tech",
@@ -218,5 +164,7 @@
       "publishedAt": "2026-12-17T10:07:16Z"
     }
   ],
-  "feedErrors": []
+  "feedErrors": [
+    "ESPN: no element found: line 1, column 0"
+  ]
 }
