@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T02:08:42.915968Z",
+  "updatedAt": "2026-12-18T08:07:15.027953Z",
   "stories": [
     {
       "category": "Local",
@@ -40,15 +40,6 @@
     {
       "category": "Local",
       "source": "The Union",
-      "title": "Miners sweep to tournament title, bring 9-1 start home for Justin Gardner Memorial Holiday Tournament",
-      "summary": "Nevada Union's boys basketball team went to famous Pebble Beach and came home with the premier trophy and two players making the all-tournament team.",
-      "url": "https://www.theunion.com/sports/miners-sweep-to-tournament-title-bring-9-1-start-home-for-justin-gardner-memorial-holiday/article_28b01a86-a7cd-4162-9928-a48f2f75c232.html",
-      "imageUrl": "https://bloximages.chicago2.vip.townnews.com/theunion.com/content/tncms/assets/v3/editorial/9/50/950e5db1-91b2-4ca8-9bc7-b049823e6a56/6b22efd3c9f01.image.jpg?resize=300%2C123",
-      "publishedAt": "2026-12-17T10:45:00Z"
-    },
-    {
-      "category": "Local",
-      "source": "The Union",
       "title": "Potential ‘relief’ from exorbitant insurance costs coming for three Nevada County non-profits",
       "summary": "An agreement was made between the County of Nevada and the Nevada Theatre Commission, North Star House, and InConcert Sierra to secure cost-effective insurance coverage during this week’s regular board meeting.",
       "url": "https://www.theunion.com/news/potential-relief-from-exorbitant-insurance-costs-coming-for-three-nevada-county-non-profits/article_3d1efe69-3b43-4c52-9a49-b41fbf2929bb.html",
@@ -56,13 +47,49 @@
       "publishedAt": "2026-12-17T10:45:00Z"
     },
     {
+      "category": "Local",
+      "source": "The Union",
+      "title": "Miners sweep to tournament title, bring 9-1 start home for Justin Gardner Memorial Holiday Tournament",
+      "summary": "Nevada Union's boys basketball team went to famous Pebble Beach and came home with the premier trophy and two players making the all-tournament team.",
+      "url": "https://www.theunion.com/sports/miners-sweep-to-tournament-title-bring-9-1-start-home-for-justin-gardner-memorial-holiday/article_28b01a86-a7cd-4162-9928-a48f2f75c232.html",
+      "imageUrl": "https://bloximages.chicago2.vip.townnews.com/theunion.com/content/tncms/assets/v3/editorial/9/50/950e5db1-91b2-4ca8-9bc7-b049823e6a56/6b22efd3c9f01.image.jpg?resize=300%2C123",
+      "publishedAt": "2026-12-17T10:45:00Z"
+    },
+    {
       "category": "World",
       "source": "BBC News",
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
       "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
-      "publishedAt": "2026-12-17T23:57:19Z"
+      "publishedAt": "2026-12-18T05:44:39Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+      "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10a2/live/6a98efa0-fa88-11f1-8d8a-73ac6882da44.jpg",
+      "publishedAt": "2026-12-18T05:18:13Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+      "publishedAt": "2026-12-18T00:32:48Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0804/live/2cf3fdc0-fa88-11f1-8d8a-73ac6882da44.jpg",
+      "publishedAt": "2026-12-18T07:06:04Z"
     },
     {
       "category": "World",
@@ -76,47 +103,74 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
-      "publishedAt": "2026-12-17T23:22:33Z"
+      "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
+      "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+      "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3008/live/96aaff20-faa6-11f1-85a8-35c443523bff.jpg",
+      "publishedAt": "2026-12-18T07:05:36Z"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-      "publishedAt": "2026-12-18T00:32:48Z"
+      "category": "Sports",
+      "source": "ESPN",
+      "title": "Judge grants TRO to Castellanos, clearing way for Texas Tech QB to play in CFP",
+      "summary": "A week of legal drama regarding Thomas Castellanos ended Thursday night when a Texas judge granted the QB a temporary restraining order, clearing him to face Miami in the CFP on Saturday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
+      "imageUrl": "",
+      "publishedAt": "2026-12-18T05:24:50Z"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8809/live/ea58a180-fa2f-11f1-83aa-1be806eb3ef7.jpg",
-      "publishedAt": "2026-12-17T16:38:34Z"
+      "category": "Sports",
+      "source": "ESPN",
+      "title": "Arizona's Lloyd rips revised PCSA, calls international cap 'discrimination'",
+      "summary": "Arizona basketball coach Tommy Lloyd said he \"vehemently\" opposed the revised PCSA's proposed cap on international student-athletes, calling the provision \"an act of discrimination.\"",
+      "url": "https://www.espn.com/college-football/story/_/id/50815622/arizona-tommy-lloyd-rips-protect-college-sports-act-amendments",
+      "imageUrl": "",
+      "publishedAt": "2026-12-18T06:53:23Z"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-      "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32eb/live/a7f8fad0-fa3c-11f1-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2026-12-17T22:13:02Z"
+      "category": "Sports",
+      "source": "ESPN",
+      "title": "49ers win but lose Evans to new Achilles injury, Samuel to shoulder issue",
+      "summary": "Niners receivers Mike Evans (Achilles) and Deebo Samuel left with injuries in Thursday night's win over the Chargers as the team closes in on the NFC's No. 1 seed.",
+      "url": "https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
+      "imageUrl": "",
+      "publishedAt": "2026-12-18T06:53:23Z"
+    },
+    {
+      "category": "Sports",
+      "source": "ESPN",
+      "title": "Embiid shines with 30, declares 'I'm not getting traded' after Sixers' win",
+      "summary": "Sixers star Joel Embiid shrugged off reports that he might be traded and scored 30 points in Thursday's 111-108 win over the Mavericks.",
+      "url": "https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win",
+      "imageUrl": "",
+      "publishedAt": "2026-12-18T06:53:23Z"
+    },
+    {
+      "category": "Sports",
+      "source": "ESPN",
+      "title": "Bucs OC supporting Irving as RB says on IG, 'I'm not a football player anymore'",
+      "summary": "Buccaneers offensive coordinator Zac Robinson said Thursday that everyone on the team is supporting the star running back.",
+      "url": "https://www.espn.com/nfl/story/_/id/50811373/buccaneers-oc-zac-robinson-says-supporting-bucky-irving",
+      "imageUrl": "",
+      "publishedAt": "2026-12-18T06:53:23Z"
+    },
+    {
+      "category": "Sports",
+      "source": "ESPN",
+      "title": "Sources: NBA floats plan for teams to protect full rosters in expansion draft",
+      "summary": "Under a new proposal, NBA teams would be able to offer three second-round draft picks to protect their entire roster from an expansion draft, sources told ESPN.",
+      "url": "https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure",
+      "imageUrl": "",
+      "publishedAt": "2026-12-18T06:53:23Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Science",
-      "title": "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
+      "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
       "summary": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
       "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28c5/live/09e54b10-fa22-11f1-91c1-c7d81c9d339a.jpg",
-      "publishedAt": "2026-12-17T22:52:38Z"
+      "publishedAt": "2026-12-18T06:03:26Z"
     },
     {
       "category": "Science & Tech",
@@ -139,32 +193,30 @@
     {
       "category": "Science & Tech",
       "source": "BBC Technology",
-      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0804/live/2cf3fdc0-fa88-11f1-8d8a-73ac6882da44.jpg",
+      "publishedAt": "2026-12-18T07:06:04Z"
+    },
+    {
+      "category": "Science & Tech",
+      "source": "BBC Technology",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
+      "publishedAt": "2026-12-18T02:13:28Z"
+    },
+    {
+      "category": "Science & Tech",
+      "source": "BBC Technology",
+      "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
       "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
       "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
       "publishedAt": "2026-12-18T00:32:48Z"
-    },
-    {
-      "category": "Science & Tech",
-      "source": "BBC Technology",
-      "title": "Amazon versus Walmart – the race for faster delivery",
-      "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg",
-      "publishedAt": "2026-12-18T00:02:50Z"
-    },
-    {
-      "category": "Science & Tech",
-      "source": "BBC Technology",
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
-      "publishedAt": "2026-12-17T23:22:33Z"
     }
   ],
-  "feedErrors": [
-    "ESPN: no element found: line 1, column 0"
-  ]
+  "feedErrors": []
 }
