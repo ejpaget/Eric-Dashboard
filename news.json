@@ -1,33 +1,6 @@
 {
-  "updatedAt": "2026-12-19T08:30:23.515768Z",
+  "updatedAt": "2026-12-19T14:35:32.047425Z",
   "stories": [
-    {
-      "category": "Local",
-      "source": "Legacy | Obituary",
-      "title": "Philip Driver Obituary (1946 - 2026) - Grass Valley, CA - Merced Sun Star - Legacy | Obituary",
-      "summary": "Philip Driver Obituary (1946 - 2026) - Grass Valley, CA - Merced Sun Star Legacy | Obituary",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb3NKWGxmOVZRQno2ZnZSaWZldlk2MWFWRTNCZktTOVYyVUxPTnNxUFh3V1AyUGxYWktHSUg1QlE4cXphVlE5eDdKbFNubjk1dHVoXzVxdTR0NkZvQ2JMUGo4cmFwdU4xUXBCdlN0cjRkMHFCQkNkTWJ0SndGTi1vbHNLTmFyT0lhc1RQMlBvdVV6ZnRS?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-12-14T17:34:00Z"
-    },
-    {
-      "category": "Local",
-      "source": "KCRA",
-      "title": "Bear takes tumble going after bird feeder in Grass Valley - KCRA",
-      "summary": "Bear takes tumble going after bird feeder in Grass Valley KCRA",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMkktQlhIXzJITXloZ18tcG9uazFjQzZ4djQzRENiLS16aG1sMktVWGZ3VHJwYTlCZW9mMzdWTUdxc2xGd0ZnV1pSNjZ2MGh3Mng1dy1mR1RxMEZDamd1bWd3Z2N0eEdjYXI5bzNwZEdmT2tseVFNa2F4U1NkSy1kQmJyTV92bWt1NnVwag?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-12-03T08:00:00Z"
-    },
-    {
-      "category": "Local",
-      "source": "YubaNet",
-      "title": "Grass Valley Fire Department Responds to Hazardous Materials Spill - YubaNet",
-      "summary": "Grass Valley Fire Department Responds to Hazardous Materials Spill YubaNet",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa042elhiYUM3ZGhhSnVQbDhYQmJmUFpidGh1UnUzU0JOLWl3NGxDTllFU1JjeGxLbnlsUW9UdDV6Q1oyWDVLYjZYbVRfVzIyZmptbzhpWkZ6aW9wTXI1SnJiREE0RFlEbzQ2N0lkQzNKQWUwYWFCUHFzYS0ycF8tT0szcllfeFcxcEljOWs0Z3BORzdMQ2Z2S2VfY2o?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-11-24T08:00:00Z"
-    },
     {
       "category": "Local",
       "source": "Legacy | Obituary",
@@ -39,10 +12,19 @@
     },
     {
       "category": "Local",
-      "source": "ABC10",
-      "title": "Five people treated after hazardous materials spill in Grass Valley - ABC10",
-      "summary": "Five people treated after hazardous materials spill in Grass Valley ABC10",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQkJuS2xBbkdjWjh1TFBtYXQwa0M4OUZoZ3VJRDJuU1A1WlRoOFE4ZEZKT3VhRGwzcFhZM3FVMmhKaTUyMk1DNXVpYy1TU0tkTzZNYURIeGV6ZS1zazB4QWpQRFdLQWFUNlVWOUhxTUJlQ05DTWI4ZXo5cS1IYllrM2tRSlFJTFVPTVBWMXpHSXNMcW1LU1RJd1AzQkFkRnBjdWdfMEpjRFQzSDFEVFk5QTl3eXpCVXp4LU5vdGJ4Y2JhRF9ubWZwQllmS0xaSXRMdVA5UEt5eWFLeXNxZElYMVJSOHFRTHNXQzFURGZCQXowUQ?oc=5",
+      "source": "KCRA",
+      "title": "5 people treated after hazardous material spill in Grass Valley - KCRA",
+      "summary": "5 people treated after hazardous material spill in Grass Valley KCRA",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdk51QmhXdmlVS29USVE5RTVUcXRuZjk5b0F2SUFrcmNGMDl6UHM2WkIwRGhQUl9DM0hKVmdSeGphTmdzNzkwcXhSQ1ZLNG5HME5sNGZOSGh4Q2dQZjM2d1FNcDNkdFdVTmZFbkRLRnM0aVdtM3JubmJKekNoRFN6Y3FR?oc=5",
+      "imageUrl": "",
+      "publishedAt": "2026-11-24T08:00:00Z"
+    },
+    {
+      "category": "Local",
+      "source": "YubaNet",
+      "title": "Grass Valley Fire Department Responds to Hazardous Materials Spill - YubaNet",
+      "summary": "Grass Valley Fire Department Responds to Hazardous Materials Spill YubaNet",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa042elhiYUM3ZGhhSnVQbDhYQmJmUFpidGh1UnUzU0JOLWl3NGxDTllFU1JjeGxLbnlsUW9UdDV6Q1oyWDVLYjZYbVRfVzIyZmptbzhpWkZ6aW9wTXI1SnJiREE0RFlEbzQ2N0lkQzNKQWUwYWFCUHFzYS0ycF8tT0szcllfeFcxcEljOWs0Z3BORzdMQ2Z2S2VfY2o?oc=5",
       "imageUrl": "",
       "publishedAt": "2026-11-24T08:00:00Z"
     },
@@ -56,6 +38,24 @@
       "publishedAt": "2026-09-29T20:28:23Z"
     },
     {
+      "category": "Local",
+      "source": "CBS News",
+      "title": "Grass Valley police remove Flock cameras again after unexpected reinstallations - CBS News",
+      "summary": "Grass Valley police remove Flock cameras again after unexpected reinstallations CBS News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNk15VGJLOWhySkFtYXVvYWVScHp0NTFqLXp5aHBhcVNaMm1ET2VUZ2V3QnBub19RdE5xTjJJdmtTbUh1eUs1ZWRLRWpJS3pBVFBxTmk0QkJMNEVEZkFHUk8yNGdPVUxaMlBFdGYtVDNQTUZUQnNJbmo4Vmpab1JtWDRQUkJycDZVbXlRNE1IcjUySXM?oc=5",
+      "imageUrl": "",
+      "publishedAt": "2026-09-07T07:00:00Z"
+    },
+    {
+      "category": "Local",
+      "source": "ABC10",
+      "title": "Why Flock cameras were reinstalled in Grass Valley after police suspended their use - ABC10",
+      "summary": "Why Flock cameras were reinstalled in Grass Valley after police suspended their use ABC10",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOVlhEN0xtby13aVBScF9JWjVwOEdPNVk1eVBrTzR5WHFsQTMyVTItaVdYUGpNNUxHeGxYcVYwSE4tNGoxeTZwM0ExWmlLRHpzNUdPckZJa3d2MGU5YWxsLTFDMTZFNG9UZy1Ya2ZJQlVZSTdmV1NPNFBMRVN3eE45QTBMbXVVLWxfOHpZd05tRjBOcEZvQk83Zmxra3Y1U1RzSVlRRmp3MnoyM3g0X0h0MjEtcTZYYXctaUw0LXEzNzZlaEFxZ1luSUVyMk05WUJHRWpIaGN6Y05LN2ZmYUlTVHIwYWh5M19JVWtfOXFoTGZsVFlZVWpEUFlzeS00X0lKNHk4Qw?oc=5",
+      "imageUrl": "",
+      "publishedAt": "2026-09-08T07:00:00Z"
+    },
+    {
       "category": "World",
       "source": "BBC News",
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
@@ -63,24 +63,6 @@
       "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
       "publishedAt": "2026-12-18T23:54:54Z"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Chinese premiere of Dune: Part Three cancelled",
-      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
-      "publishedAt": "2026-12-19T08:04:25Z"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "US says thousands of Somali refugees could be deported",
-      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
-      "publishedAt": "2026-12-19T07:27:23Z"
     },
     {
       "category": "World",
@@ -94,20 +76,92 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
-      "publishedAt": "2026-12-19T00:33:50Z"
+      "title": "US says thousands of Somali refugees could be deported",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
+      "publishedAt": "2026-12-19T07:27:23Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
-      "publishedAt": "2026-12-19T00:12:39Z"
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg",
+      "publishedAt": "2026-12-19T13:01:23Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5dc/live/8234cd50-fb50-11f1-a65a-110f865d5ef2.jpg",
+      "publishedAt": "2026-12-19T03:33:24Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg",
+      "publishedAt": "2026-12-19T12:37:58Z"
+    },
+    {
+      "category": "Sports",
+      "source": "ESPN",
+      "title": "BYU ends Indiana's title defense, secures date with Georgia in CFP quarters",
+      "summary": "Playing for the Big 12 as much as itself, BYU authored a 31-21 win over Indiana in the College Football Playoff, a victory in which the Cougars played \"our brand of football,\" according to defensive tackle Keanu Tanuvasa.",
+      "url": "https://www.espn.com/college-football/story/_/id/50824248/byu-muzzles-indiana-secures-berth-cfp-quarterfinals",
+      "imageUrl": "",
+      "publishedAt": "2026-12-19T14:09:16Z"
+    },
+    {
+      "category": "Sports",
+      "source": "ESPN",
+      "title": "Cignetti rues goal-line disaster on opening drive that sank Indiana's CFP hopes",
+      "summary": "From the doorstep to disaster, Indiana had the ball at the 1 on its opening drive but surrendered a 100-yard pick-six three plays later in a CFP loss to BYU.",
+      "url": "https://www.espn.com/college-football/story/_/id/50824999/indiana-curt-cignetti-rues-goal-line-disaster-cfp-loss-byu",
+      "imageUrl": "",
+      "publishedAt": "2026-12-19T14:21:02Z"
+    },
+    {
+      "category": "Sports",
+      "source": "ESPN",
+      "title": "MLB does away with Pride Night uniforms, cites 'needless, counterproductive controversy'",
+      "summary": "MLB will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Dodgers and Giants had been able to do since 2023.",
+      "url": "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy",
+      "imageUrl": "",
+      "publishedAt": "2026-12-19T14:09:16Z"
+    },
+    {
+      "category": "Sports",
+      "source": "ESPN",
+      "title": "Court denies NCAA emergency request; Texas Tech QB Castellanos can play in CFP",
+      "summary": "A Texas appeals court denied an NCAA request for an emergency order, keeping Texas Tech QB Thomas Castellanos on track to play in the College Football Playoff.",
+      "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
+      "imageUrl": "",
+      "publishedAt": "2026-12-19T14:09:17Z"
+    },
+    {
+      "category": "Sports",
+      "source": "ESPN",
+      "title": "Brown calls out starting five after 'inconsistent' Knicks lose to Wizards",
+      "summary": "The Knicks' starting five, long a source of championship strength for the franchise, was called out after coach Mike Brown watched his club lose to the short-handed Wizards.",
+      "url": "https://www.espn.com/nba/story/_/id/50825105/knicks-wade-too-many-dry-spells-loss-wizards",
+      "imageUrl": "",
+      "publishedAt": "2026-12-19T14:09:17Z"
+    },
+    {
+      "category": "Sports",
+      "source": "ESPN",
+      "title": "Injury-ravaged Thunder see Mitchell carried off court with apparent leg injury",
+      "summary": "Already thin entering Friday's game against the Hornets, the Thunder lost guard Ajay Mitchell to an apparent left leg injury late in the second quarter.",
+      "url": "https://www.espn.com/nba/story/_/id/50822800/thunder-ajay-mitchell-carried-court-apparent-leg-injury",
+      "imageUrl": "",
+      "publishedAt": "2026-12-19T14:09:16Z"
     },
     {
       "category": "Science & Tech",
@@ -165,7 +219,6 @@
     }
   ],
   "feedErrors": [
-    "The Union: HTTP Error 429: Too Many Requests",
-    "ESPN: no element found: line 1, column 0"
+    "The Union: HTTP Error 429: Too Many Requests"
   ]
 }
