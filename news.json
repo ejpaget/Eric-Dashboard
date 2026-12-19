@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:36:05.956083Z",
+  "updatedAt": "2026-12-19T02:36:29.118738Z",
   "stories": [
     {
       "category": "Local",
@@ -21,21 +21,21 @@
     },
     {
       "category": "Local",
+      "source": "YubaNet",
+      "title": "Happening Now – December 2026 - YubaNet",
+      "summary": "Happening Now – December 2026 YubaNet",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9oc2pzcm0xTzFQM2FwTlpqMFNxN0J6M1VlejljMnQxaFVJT3g1ZXRRenpodE1hYnJMOXRtTXZtNzBka0g2dWJiSg?oc=5",
+      "imageUrl": "",
+      "publishedAt": "2026-12-01T08:00:00Z"
+    },
+    {
+      "category": "Local",
       "source": "Legacy | Obituary",
       "title": "Philip Driver Obituary (1946 - 2026) - Grass Valley, CA - Merced Sun Star - Legacy | Obituary",
       "summary": "Philip Driver Obituary (1946 - 2026) - Grass Valley, CA - Merced Sun Star Legacy | Obituary",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb3NKWGxmOVZRQno2ZnZSaWZldlk2MWFWRTNCZktTOVYyVUxPTnNxUFh3V1AyUGxYWktHSUg1QlE4cXphVlE5eDdKbFNubjk1dHVoXzVxdTR0NkZvQ2JMUGo4cmFwdU4xUXBCdlN0cjRkMHFCQkNkTWJ0SndGTi1vbHNLTmFyT0lhc1RQMlBvdVV6ZnRS?oc=5",
       "imageUrl": "",
       "publishedAt": "2026-12-14T17:34:00Z"
-    },
-    {
-      "category": "Local",
-      "source": "YubaNet",
-      "title": "Grass Valley Fire Department Responds to Hazardous Materials Spill - YubaNet",
-      "summary": "Grass Valley Fire Department Responds to Hazardous Materials Spill YubaNet",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa042elhiYUM3ZGhhSnVQbDhYQmJmUFpidGh1UnUzU0JOLWl3NGxDTllFU1JjeGxLbnlsUW9UdDV6Q1oyWDVLYjZYbVRfVzIyZmptbzhpWkZ6aW9wTXI1SnJiREE0RFlEbzQ2N0lkQzNKQWUwYWFCUHFzYS0ycF8tT0szcllfeFcxcEljOWs0Z3BORzdMQ2Z2S2VfY2o?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-11-24T08:00:00Z"
     },
     {
       "category": "Local",
@@ -59,10 +59,10 @@
       "category": "World",
       "source": "BBC News",
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "summary": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
+      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
       "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
-      "publishedAt": "2026-12-18T22:41:40Z"
+      "publishedAt": "2026-12-18T23:54:54Z"
     },
     {
       "category": "World",
@@ -71,7 +71,7 @@
       "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
       "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
-      "publishedAt": "2026-12-18T23:17:49Z"
+      "publishedAt": "2026-12-19T00:12:39Z"
     },
     {
       "category": "World",
@@ -94,11 +94,11 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-      "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
       "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
-      "publishedAt": "2026-12-18T20:23:54Z"
+      "publishedAt": "2026-12-19T00:33:50Z"
     },
     {
       "category": "World",
