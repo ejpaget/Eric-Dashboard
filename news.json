@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-21T06:12:42.606782Z",
+  "updatedAt": "2026-12-21T16:05:59.870762Z",
   "stories": [
-    {
-      "category": "Local",
-      "source": "Legacy | Obituary",
-      "title": "Philip Driver Obituary (1946 - 2026) - Grass Valley, CA - Merced Sun Star - Legacy | Obituary",
-      "summary": "Philip Driver Obituary (1946 - 2026) - Grass Valley, CA - Merced Sun Star Legacy | Obituary",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb3NKWGxmOVZRQno2ZnZSaWZldlk2MWFWRTNCZktTOVYyVUxPTnNxUFh3V1AyUGxYWktHSUg1QlE4cXphVlE5eDdKbFNubjk1dHVoXzVxdTR0NkZvQ2JMUGo4cmFwdU4xUXBCdlN0cjRkMHFCQkNkTWJ0SndGTi1vbHNLTmFyT0lhc1RQMlBvdVV6ZnRS?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-12-14T17:34:00Z"
-    },
     {
       "category": "Local",
       "source": "KCRA",
@@ -18,6 +9,15 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMkktQlhIXzJITXloZ18tcG9uazFjQzZ4djQzRENiLS16aG1sMktVWGZ3VHJwYTlCZW9mMzdWTUdxc2xGd0ZnV1pSNjZ2MGh3Mng1dy1mR1RxMEZDamd1bWd3Z2N0eEdjYXI5bzNwZEdmT2tseVFNa2F4U1NkSy1kQmJyTV92bWt1NnVwag?oc=5",
       "imageUrl": "",
       "publishedAt": "2026-12-03T08:00:00Z"
+    },
+    {
+      "category": "Local",
+      "source": "Legacy | Obituary",
+      "title": "Philip Driver Obituary (1946 - 2026) - Grass Valley, CA - Merced Sun Star - Legacy | Obituary",
+      "summary": "Philip Driver Obituary (1946 - 2026) - Grass Valley, CA - Merced Sun Star Legacy | Obituary",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb3NKWGxmOVZRQno2ZnZSaWZldlk2MWFWRTNCZktTOVYyVUxPTnNxUFh3V1AyUGxYWktHSUg1QlE4cXphVlE5eDdKbFNubjk1dHVoXzVxdTR0NkZvQ2JMUGo4cmFwdU4xUXBCdlN0cjRkMHFCQkNkTWJ0SndGTi1vbHNLTmFyT0lhc1RQMlBvdVV6ZnRS?oc=5",
+      "imageUrl": "",
+      "publishedAt": "2026-12-14T17:34:00Z"
     },
     {
       "category": "Local",
@@ -58,83 +58,101 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+      "publishedAt": "2026-12-21T15:54:41Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Four Seasons singer Frankie Valli dies aged 92",
+      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg",
+      "publishedAt": "2026-12-21T13:26:08Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg",
+      "publishedAt": "2026-12-21T13:08:30Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
       "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-      "publishedAt": "2026-12-20T22:19:15Z"
+      "publishedAt": "2026-12-21T09:41:29Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
-      "publishedAt": "2026-12-21T03:20:39Z"
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ad7/live/c531a1d0-fd19-11f1-83aa-1be806eb3ef7.jpg",
+      "publishedAt": "2026-12-21T00:12:22Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "title": "Many at Stanford want to know why a student charged with rape returned to class",
       "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
       "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1f3/live/ac8596b0-fb1f-11f1-bded-df1e127ae3b6.jpg",
       "publishedAt": "2026-12-21T02:48:47Z"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "US braces for storm that could bring Christmas travel disruption",
-      "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "category": "Science & Tech",
+      "source": "BBC Science",
+      "title": "Thousands without power in northwest US as winter storm snarls travel before Christmas",
+      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
       "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg",
-      "publishedAt": "2026-12-21T02:09:25Z"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-      "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
-      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg",
-      "publishedAt": "2026-12-20T21:06:14Z"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
-      "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
-      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae69/live/3dafae70-fce5-11f1-8113-0d52b88a7e4f.jpg",
-      "publishedAt": "2026-12-21T04:56:57Z"
+      "publishedAt": "2026-12-21T15:50:04Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Science",
-      "title": "US braces for storm that could bring Christmas travel disruption",
-      "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg",
-      "publishedAt": "2026-12-21T02:09:25Z"
+      "title": "How to spot the peak of the Ursid meteor shower this week",
+      "summary": "The peak of the last meteor shower of the year is set to light up the night sky this week.",
+      "url": "https://www.bbc.co.uk/weather/articles/c6742x7npkywo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a7e/live/ef431410-ee49-11f1-af40-b749afbbc855.jpg",
+      "publishedAt": "2026-12-21T15:00:51Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Science",
-      "title": "Storm to cause 'problems with Christmas travel' in the US",
-      "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
-      "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa3e/live/d9650800-fca0-11f1-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2026-12-20T18:20:30Z"
+      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+      "summary": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
+      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b4a/live/4f769350-fd2e-11f1-bbf3-2f61110603a9.jpg",
+      "publishedAt": "2026-12-21T12:47:35Z"
     },
     {
       "category": "Science & Tech",
-      "source": "BBC Science",
-      "title": "Discovering birdsong's secret language during my painful year",
-      "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
-      "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7d4/live/8eabfb90-fa41-11f1-857b-116d6e26972c.jpg",
-      "publishedAt": "2026-12-20T00:17:49Z"
+      "source": "BBC Technology",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+      "publishedAt": "2026-12-21T15:54:41Z"
+    },
+    {
+      "category": "Science & Tech",
+      "source": "BBC Technology",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+      "publishedAt": "2026-12-21T14:53:39Z"
     },
     {
       "category": "Science & Tech",
@@ -144,24 +162,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
       "publishedAt": "2026-12-20T00:40:33Z"
-    },
-    {
-      "category": "Science & Tech",
-      "source": "BBC Technology",
-      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
-      "publishedAt": "2026-12-19T23:05:29Z"
-    },
-    {
-      "category": "Science & Tech",
-      "source": "BBC Technology",
-      "title": "007 will return - James Bond game sequel revealed to be in the works",
-      "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b09/live/dc90f4b0-fb0d-11f1-a65e-c357c97eeb8b.jpg",
-      "publishedAt": "2026-12-18T18:08:57Z"
     }
   ],
   "feedErrors": [
