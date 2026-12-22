@@ -1,59 +1,86 @@
 {
-  "updatedAt": "2026-12-22T18:13:30.347271Z",
+  "updatedAt": "2026-12-22T23:30:16.061876Z",
   "stories": [
     {
       "category": "Local",
-      "source": "KCRA",
-      "title": "Bear takes tumble going after bird feeder in Grass Valley - KCRA",
-      "summary": "Bear takes tumble going after bird feeder in Grass Valley KCRA",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMkktQlhIXzJITXloZ18tcG9uazFjQzZ4djQzRENiLS16aG1sMktVWGZ3VHJwYTlCZW9mMzdWTUdxc2xGd0ZnV1pSNjZ2MGh3Mng1dy1mR1RxMEZDamd1bWd3Z2N0eEdjYXI5bzNwZEdmT2tseVFNa2F4U1NkSy1kQmJyTV92bWt1NnVwag?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-12-03T08:00:00Z"
+      "source": "The Union",
+      "title": "Sponsored: Don’t let reflux ruin your holiday season meals",
+      "summary": "It’s an ailment that affects about 20 percent of the U.S. population and has ruined more than a few meals: GERD — gastroesophageal reflux disease, also known as reflux — affects one in five Americans regularly.",
+      "url": "https://www.theunion.com/lifestyles/health/sponsored-don-t-let-reflux-ruin-your-holiday-season-meals/article_b8ce5fe1-7b7f-44c5-bd21-41f044759c2a.html",
+      "imageUrl": "https://bloximages.chicago2.vip.townnews.com/theunion.com/content/tncms/assets/v3/editorial/2/e5/2e5e6702-474b-49cb-bd3d-3de2322a43b2/6b2ab34ff13d5.image.jpg?resize=300%2C200",
+      "publishedAt": "2026-12-22T18:15:00Z"
     },
     {
       "category": "Local",
-      "source": "Legacy | Obituary",
-      "title": "Philip Driver Obituary (1946 - 2026) - Grass Valley, CA - Merced Sun Star - Legacy | Obituary",
-      "summary": "Philip Driver Obituary (1946 - 2026) - Grass Valley, CA - Merced Sun Star Legacy | Obituary",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb3NKWGxmOVZRQno2ZnZSaWZldlk2MWFWRTNCZktTOVYyVUxPTnNxUFh3V1AyUGxYWktHSUg1QlE4cXphVlE5eDdKbFNubjk1dHVoXzVxdTR0NkZvQ2JMUGo4cmFwdU4xUXBCdlN0cjRkMHFCQkNkTWJ0SndGTi1vbHNLTmFyT0lhc1RQMlBvdVV6ZnRS?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-12-14T17:34:00Z"
+      "source": "The Union",
+      "title": "Making a list: Prepare now for local stores' and restaurants' holiday hours",
+      "summary": "Now that many of us are preparing for the proverbial long winter’s nap, the week of Christmas is upon us, and the holiday will largely affect the hours of our favorite shops and eateries. We’re here to help; hopefully the…",
+      "url": "https://www.theunion.com/news/making-a-list-prepare-now-for-local-stores-and-restaurants-holiday-hours/article_02afe6f0-1752-4243-9d77-8dd86810009a.html",
+      "imageUrl": "https://bloximages.chicago2.vip.townnews.com/theunion.com/content/tncms/assets/v3/editorial/6/b9/6b93bde8-0a19-42a8-b4e6-d21670f7420c/6b29b8bf92738.image.jpg?resize=300%2C326",
+      "publishedAt": "2026-12-22T11:45:00Z"
     },
     {
       "category": "Local",
-      "source": "YubaNet",
-      "title": "Happening Now – December 2026 - YubaNet",
-      "summary": "Happening Now – December 2026 YubaNet",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9oc2pzcm0xTzFQM2FwTlpqMFNxN0J6M1VlejljMnQxaFVJT3g1ZXRRenpodE1hYnJMOXRtTXZtNzBka0g2dWJiSg?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-12-01T08:00:00Z"
+      "source": "The Union",
+      "title": "Six Nevada County organizations unite to encourage the gift of nourishment this holiday season",
+      "summary": "Six Nevada County nonprofit organizations are coming together this holiday season with a shared message: a stronger, healthier community starts with ensuring everyone has access to nourishing food.",
+      "url": "https://www.theunion.com/news/six-nevada-county-organizations-unite-to-encourage-the-gift-of-nourishment-this-holiday-season/article_7f3339bf-f329-4420-a5d9-7cbe6bc56c2b.html",
+      "imageUrl": "https://bloximages.chicago2.vip.townnews.com/theunion.com/content/tncms/assets/v3/editorial/9/82/98255727-4eda-4550-ad88-7fd3fa9cd027/6737bcf84fc39.image.jpg?resize=300%2C208",
+      "publishedAt": "2026-12-22T11:30:00Z"
     },
     {
       "category": "Local",
-      "source": "ABC10",
-      "title": "Five people treated after hazardous materials spill in Grass Valley - ABC10",
-      "summary": "Five people treated after hazardous materials spill in Grass Valley ABC10",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQkJuS2xBbkdjWjh1TFBtYXQwa0M4OUZoZ3VJRDJuU1A1WlRoOFE4ZEZKT3VhRGwzcFhZM3FVMmhKaTUyMk1DNXVpYy1TU0tkTzZNYURIeGV6ZS1zazB4QWpQRFdLQWFUNlVWOUhxTUJlQ05DTWI4ZXo5cS1IYllrM2tRSlFJTFVPTVBWMXpHSXNMcW1LU1RJd1AzQkFkRnBjdWdfMEpjRFQzSDFEVFk5QTl3eXpCVXp4LU5vdGJ4Y2JhRF9ubWZwQllmS0xaSXRMdVA5UEt5eWFLeXNxZElYMVJSOHFRTHNXQzFURGZCQXowUQ?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-11-24T08:00:00Z"
+      "source": "The Union",
+      "title": "Gold Country Senior Services celebrates 50 years serving western Nevada County seniors",
+      "summary": "Gold Country Senior Services marks 50 years of advocacy for older adults in western Nevada County this year and invites the community to celebrate. Festivities begin February 7, 2027, with the organization's annual fundraising gala, Aging Well: Wine, Chocolate and…",
+      "url": "https://www.theunion.com/news/gold-country-senior-services-celebrates-50-years-serving-western-nevada-county-seniors/article_d2859443-57e0-4d01-a9e6-ee1f14bebb09.html",
+      "imageUrl": "https://bloximages.chicago2.vip.townnews.com/theunion.com/content/tncms/assets/v3/editorial/e/55/e558b625-2f6b-4b60-9ac7-5b452fa931b2/6a7cf63b996dd.image.jpg?resize=300%2C225",
+      "publishedAt": "2026-12-22T11:15:00Z"
     },
     {
       "category": "Local",
-      "source": "Nevada County (.gov)",
-      "title": "News Flash Archive - Election Operations Move to Ballot Processing Center in Grass Valley Friday, Oct. 2 - Nevada County (.gov)",
-      "summary": "News Flash Archive - Election Operations Move to Ballot Processing Center in Grass Valley Friday, Oct. 2 Nevada County (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84N0wzUmJ4eHl6RGhudHlWa1R2QlJ3NmROaE9tVVVHZGJQcGhGTnJPcHVibk9JamNLWkNpVmZ1UkVqbHVYWl9aeElnbkIwWWVVbGdIbFB3UmoydExBYzZzeE1ocUdfTEVYeGJR?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-09-29T20:28:23Z"
+      "source": "The Union",
+      "title": "John Seivert: Two wheels, four seasons — A lifetime of fitness in Nevada County",
+      "summary": "Here we go again. It's that time of year when we start thinking about New Year's resolutions, losing those extra holiday pounds, eating healthier and getting back into shape. The gyms will be packed in January, a little less crowded…",
+      "url": "https://www.theunion.com/lifestyles/john-seivert-two-wheels-four-seasons-a-lifetime-of-fitness-in-nevada-county/article_217adb87-1b8e-4818-8ecd-24196a59f0b8.html",
+      "imageUrl": "https://bloximages.chicago2.vip.townnews.com/theunion.com/content/tncms/assets/v3/editorial/a/3f/a3f4df95-8ebf-4d32-a9d1-e63f88091dc3/6b2863b2c4871.image.jpg?resize=300%2C247",
+      "publishedAt": "2026-12-22T10:30:00Z"
     },
     {
       "category": "Local",
-      "source": "MaxPreps",
-      "title": "Videos - Nevada Union Miners (Grass Valley, CA) Basketball - MaxPreps",
-      "summary": "Videos - Nevada Union Miners (Grass Valley, CA) Basketball MaxPreps",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMW5zSXhhR1R4VHJBX0J4clg1M0JOX0hUVlhHNlRGUEdsZXBZLWt1OXBTTDh6X1BzVFFtaV80dWtyYThTcU9xVm9hOHFWQUI2QTNtdVNFUkpGRy1ndC1LSk5nR0hjUERWdF9lOFV6QnM5eUJGWEp4eG9CbFhOcUVjeFhRaUUwb05yYzUzWTVYRUNGRlFGdmM0OTh2Y1YyY2wwYXcxZ0prLVhkNmdRX1Z4Z1o5clFwdHFSVjB1OEluWXRadmtJck5XcFVn?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-12-03T05:08:41Z"
+      "source": "The Union",
+      "title": "Glenn Kenes: Start the new year with a clear look at your finances",
+      "summary": "As we look ahead to 2027, we hope you are enjoying the holiday season and all the wonderful activities our local community has to offer.",
+      "url": "https://www.theunion.com/news/glenn-kenes-start-the-new-year-with-a-clear-look-at-your-finances/article_47da5133-f8cd-4e9c-9eac-162feb46a951.html",
+      "imageUrl": "https://bloximages.chicago2.vip.townnews.com/theunion.com/content/tncms/assets/v3/editorial/1/34/1345e3ba-8bca-11ed-8a0d-fb670ad59e5c/63b4cdede446d.image.jpg",
+      "publishedAt": "2026-12-22T10:15:00Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1efe/live/892d88d0-fe44-11f1-a1c3-f32b9e31c188.jpg",
+      "publishedAt": "2026-12-22T21:08:21Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-22T20:13:34Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-22T20:04:03Z"
     },
     {
       "category": "World",
@@ -61,8 +88,8 @@
       "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
       "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
       "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg",
-      "publishedAt": "2026-12-22T15:18:27Z"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-22T21:32:03Z"
     },
     {
       "category": "World",
@@ -76,15 +103,6 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg",
-      "publishedAt": "2026-12-22T12:57:35Z"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
       "title": "China and EU criticise US move to restrict AI chip exports",
       "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
@@ -92,49 +110,31 @@
       "publishedAt": "2026-12-22T14:38:28Z"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
-      "publishedAt": "2026-12-22T14:07:48Z"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
-      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2026-12-22T16:41:08Z"
+      "category": "Science & Tech",
+      "source": "BBC Science",
+      "title": "Severe weather threatens busy US holiday travel",
+      "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/611b/live/91704330-fe48-11f1-8cef-45f1626873d5.jpg",
+      "publishedAt": "2026-12-22T21:24:46Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Science",
-      "title": "At least 23 killed in second deadly mudslide in Peru",
-      "summary": "It comes just five days after at least 25 people were killed in another landslide in the country.",
-      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg",
-      "publishedAt": "2026-12-22T17:43:13Z"
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-22T20:13:34Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Science",
-      "title": "Festive 1p supermarket veg sale causes farmer fury",
-      "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg",
-      "publishedAt": "2026-12-22T15:02:11Z"
-    },
-    {
-      "category": "Science & Tech",
-      "source": "BBC Science",
-      "title": "Christmas Eve supermoon to light up UK night sky",
-      "summary": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
-      "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1b8/live/e1234b20-ee35-11f1-9d3a-1beaa81e5006.jpg",
-      "publishedAt": "2026-12-22T13:08:24Z"
+      "title": "Severe storm to cause major holiday disruption in the US",
+      "summary": "Heavy rain, snowfall and flash flooding are all likely as the storm pushes east across the United States states during the Christmas travel period.",
+      "url": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfe4/live/db051390-fe39-11f1-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-22T19:30:55Z"
     },
     {
       "category": "Science & Tech",
@@ -165,7 +165,6 @@
     }
   ],
   "feedErrors": [
-    "The Union: HTTP Error 429: Too Many Requests",
     "ESPN: no element found: line 1, column 0"
   ]
 }
