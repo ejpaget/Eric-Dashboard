@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:24:16.588897Z",
+  "updatedAt": "2026-12-22T18:13:30.347271Z",
   "stories": [
     {
       "category": "Local",
@@ -21,15 +21,6 @@
     },
     {
       "category": "Local",
-      "source": "Nevada County (.gov)",
-      "title": "News Flash Archive - Election Operations Move to Ballot Processing Center in Grass Valley Friday, Oct. 2 - Nevada County (.gov)",
-      "summary": "News Flash Archive - Election Operations Move to Ballot Processing Center in Grass Valley Friday, Oct. 2 Nevada County (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84N0wzUmJ4eHl6RGhudHlWa1R2QlJ3NmROaE9tVVVHZGJQcGhGTnJPcHVibk9JamNLWkNpVmZ1UkVqbHVYWl9aeElnbkIwWWVVbGdIbFB3UmoydExBYzZzeE1ocUdfTEVYeGJR?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-09-29T20:28:23Z"
-    },
-    {
-      "category": "Local",
       "source": "YubaNet",
       "title": "Happening Now – December 2026 - YubaNet",
       "summary": "Happening Now – December 2026 YubaNet",
@@ -48,93 +39,120 @@
     },
     {
       "category": "Local",
-      "source": "CBS News",
-      "title": "Grass Valley police remove Flock cameras again after unexpected reinstallations - CBS News",
-      "summary": "Grass Valley police remove Flock cameras again after unexpected reinstallations CBS News",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNk15VGJLOWhySkFtYXVvYWVScHp0NTFqLXp5aHBhcVNaMm1ET2VUZ2V3QnBub19RdE5xTjJJdmtTbUh1eUs1ZWRLRWpJS3pBVFBxTmk0QkJMNEVEZkFHUk8yNGdPVUxaMlBFdGYtVDNQTUZUQnNJbmo4Vmpab1JtWDRQUkJycDZVbXlRNE1IcjUySXM?oc=5",
+      "source": "Nevada County (.gov)",
+      "title": "News Flash Archive - Election Operations Move to Ballot Processing Center in Grass Valley Friday, Oct. 2 - Nevada County (.gov)",
+      "summary": "News Flash Archive - Election Operations Move to Ballot Processing Center in Grass Valley Friday, Oct. 2 Nevada County (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84N0wzUmJ4eHl6RGhudHlWa1R2QlJ3NmROaE9tVVVHZGJQcGhGTnJPcHVibk9JamNLWkNpVmZ1UkVqbHVYWl9aeElnbkIwWWVVbGdIbFB3UmoydExBYzZzeE1ocUdfTEVYeGJR?oc=5",
       "imageUrl": "",
-      "publishedAt": "2026-09-07T07:00:00Z"
+      "publishedAt": "2026-09-29T20:28:23Z"
+    },
+    {
+      "category": "Local",
+      "source": "MaxPreps",
+      "title": "Videos - Nevada Union Miners (Grass Valley, CA) Basketball - MaxPreps",
+      "summary": "Videos - Nevada Union Miners (Grass Valley, CA) Basketball MaxPreps",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMW5zSXhhR1R4VHJBX0J4clg1M0JOX0hUVlhHNlRGUEdsZXBZLWt1OXBTTDh6X1BzVFFtaV80dWtyYThTcU9xVm9hOHFWQUI2QTNtdVNFUkpGRy1ndC1LSk5nR0hjUERWdF9lOFV6QnM5eUJGWEp4eG9CbFhOcUVjeFhRaUUwb05yYzUzWTVYRUNGRlFGdmM0OTh2Y1YyY2wwYXcxZ0prLVhkNmdRX1Z4Z1o5clFwdHFSVjB1OEluWXRadmtJck5XcFVn?oc=5",
+      "imageUrl": "",
+      "publishedAt": "2026-12-03T05:08:41Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg",
+      "publishedAt": "2026-12-22T15:18:27Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
+      "publishedAt": "2026-12-22T17:58:06Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg",
+      "publishedAt": "2026-12-22T12:57:35Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-      "publishedAt": "2026-12-22T06:54:51Z"
+      "publishedAt": "2026-12-22T14:38:28Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-      "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-      "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/0c593000-fd3d-11f1-bbf3-2f61110603a9.jpg",
-      "publishedAt": "2026-12-22T06:00:17Z"
+      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
+      "publishedAt": "2026-12-22T14:07:48Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg",
-      "publishedAt": "2026-12-21T18:35:49Z"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "India bans foreigners from joining anti-government protests",
-      "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-      "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f94/live/32c1c1a0-fddb-11f1-b2ba-512104b4ad08.jpg",
-      "publishedAt": "2026-12-22T07:46:08Z"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2026-12-21T22:44:35Z"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Singapore jails man who punched passenger for reclining seat on flight",
-      "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
-      "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg",
-      "publishedAt": "2026-12-22T09:11:43Z"
+      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-22T16:41:08Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Science",
-      "title": "'Extraordinary response' as charity raises £13m to save historic estate",
-      "summary": "The Woodland Trust has vowed to 'protect and restore' historic Nannau estate, in Eryri, north Wales.",
-      "url": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5eaa/live/58fc99a0-fc62-11f1-b07f-e7a1b46efe40.jpg",
-      "publishedAt": "2026-12-22T11:04:36Z"
+      "title": "At least 23 killed in second deadly mudslide in Peru",
+      "summary": "It comes just five days after at least 25 people were killed in another landslide in the country.",
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-22T17:43:13Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Science",
-      "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
-      "summary": "Further rain, snow, and powerful winds are forecast on Tuesday as millions try to make journeys for Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d330/live/e7fa0070-fdf2-11f1-aeca-836e7cd560a6.jpg",
-      "publishedAt": "2026-12-22T10:46:00Z"
+      "title": "Festive 1p supermarket veg sale causes farmer fury",
+      "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-22T15:02:11Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Science",
-      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
-      "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
-      "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg",
-      "publishedAt": "2026-12-22T01:03:42Z"
+      "title": "Christmas Eve supermoon to light up UK night sky",
+      "summary": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
+      "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1b8/live/e1234b20-ee35-11f1-9d3a-1beaa81e5006.jpg",
+      "publishedAt": "2026-12-22T13:08:24Z"
+    },
+    {
+      "category": "Science & Tech",
+      "source": "BBC Technology",
+      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
+      "publishedAt": "2026-12-22T17:21:29Z"
+    },
+    {
+      "category": "Science & Tech",
+      "source": "BBC Technology",
+      "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
+      "publishedAt": "2026-12-22T11:56:42Z"
     },
     {
       "category": "Science & Tech",
@@ -144,24 +162,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
       "publishedAt": "2026-12-22T02:55:57Z"
-    },
-    {
-      "category": "Science & Tech",
-      "source": "BBC Technology",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
-      "publishedAt": "2026-12-21T22:46:57Z"
-    },
-    {
-      "category": "Science & Tech",
-      "source": "BBC Technology",
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
-      "publishedAt": "2026-12-21T20:46:23Z"
     }
   ],
   "feedErrors": [
