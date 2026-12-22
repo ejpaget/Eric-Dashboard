@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:58:25.712097Z",
+  "updatedAt": "2026-12-22T03:51:14.279940Z",
   "stories": [
     {
       "category": "Local",
@@ -62,7 +62,7 @@
       "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
-      "publishedAt": "2026-12-21T22:52:24Z"
+      "publishedAt": "2026-12-22T01:35:15Z"
     },
     {
       "category": "World",
@@ -112,20 +112,11 @@
     {
       "category": "Sports",
       "source": "ESPN",
-      "title": "Connelly's alt-college football awards: Shining a light on underappreciated performers",
-      "summary": "The major awards have been distributed, but Bill Connelly has his own hardware to hand out, from 'Dog in Him' and YAC Kings, to Upset of the Year and more.",
-      "url": "https://www.espn.com/college-football/story/_/id/50839495/connelly-alternative-awards-2026-college-football",
-      "imageUrl": "",
-      "publishedAt": "2026-12-21T20:31:34Z"
-    },
-    {
-      "category": "Sports",
-      "source": "ESPN",
       "title": "Sources: Nike cuts ties with KD, in talks with LeBron over competing youth circuit",
-      "summary": "Nike has terminated its partnership with Houston Rockets star Kevin Durant, effective immediately, the company told ESPN.",
+      "summary": "Nike terminated its partnership with Kevin Durant over his investment in a competing youth basketball league, a decision the Rockets' star called 'heartbreaking.'",
       "url": "https://www.espn.com/nba/story/_/id/50851513/nike-terminates-partnership-rockets-star-kevin-durant",
       "imageUrl": "",
-      "publishedAt": "2026-12-21T22:51:38Z"
+      "publishedAt": "2026-12-22T01:37:01Z"
     },
     {
       "category": "Sports",
@@ -134,16 +125,25 @@
       "summary": "The Steelers will start Will Howard at quarterback on Sunday against the Panthers, coach Mike McCarthy announced Monday.",
       "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
       "imageUrl": "",
-      "publishedAt": "2026-12-21T22:51:38Z"
+      "publishedAt": "2026-12-22T01:37:01Z"
     },
     {
       "category": "Sports",
       "source": "ESPN",
       "title": "Ravens' Bateman indicted by Georgia grand jury in domestic violence case",
-      "summary": "Ravens wide receiver Rashod Bateman was indicted on Friday by a Georgia grand jury in a domestic violence case involving the mother of his child.",
+      "summary": "Ravens wide receiver Rashod Bateman was indicted Friday by a Georgia grand jury in a domestic violence case involving the mother of his child.",
       "url": "https://www.espn.com/nfl/story/_/id/50851930/ravens-rashod-bateman-indicted-domestic-violence-case",
       "imageUrl": "",
-      "publishedAt": "2026-12-21T22:51:38Z"
+      "publishedAt": "2026-12-22T01:37:01Z"
+    },
+    {
+      "category": "Sports",
+      "source": "ESPN",
+      "title": "Sources: Lions' St. Brown gets good news on injury, has chance to face Giants",
+      "summary": "Lions WR Amon-Ra St. Brown received good news as testing on his ribs revealed he doesn't have a long-term injury, sources told NFL Network's Ian Rapoport.",
+      "url": "https://www.espn.com/nfl/story/_/id/50852208/lions-amon-ra-st-brown-gets-good-news-rib-injury",
+      "imageUrl": "",
+      "publishedAt": "2026-12-22T01:37:01Z"
     },
     {
       "category": "Sports",
@@ -152,25 +152,16 @@
       "summary": "Michigan quarterback Bryce Underwood is entering the NCAA transfer portal, according to his agent Brandon Grier of Equity Sports. Underwood was the No. 1 overall recruit in the 2025 class.",
       "url": "https://www.espn.com/college-football/story/_/id/50850740/michigan-qb-bryce-underwood-entering-transfer-portal",
       "imageUrl": "",
-      "publishedAt": "2026-12-21T22:51:38Z"
+      "publishedAt": "2026-12-22T01:37:01Z"
     },
     {
       "category": "Sports",
       "source": "ESPN",
-      "title": "Boston College suspends men's hockey team through Jan. 9 over hazing probe",
-      "summary": "Boston College has suspended its men's hockey program through Jan. 9 over a report of hazing.",
-      "url": "https://www.espn.com/college-sports/story/_/id/50850586/bc-suspends-hockey-team-jan-9-hazing",
+      "title": "Texas State drops 65 points on Western Michigan in Potato Bowl rout",
+      "summary": "Texas State rolled to a 65-17 victory over Western Michigan on Monday in the Famous Idaho Potato Bowl at Albertsons Stadium.",
+      "url": "https://www.espn.com/college-football/story/_/id/50852413/texas-state-drops-65-points-wmu-potato-bowl-rout",
       "imageUrl": "",
-      "publishedAt": "2026-12-21T22:51:38Z"
-    },
-    {
-      "category": "Science & Tech",
-      "source": "BBC Science",
-      "title": "SpaceX successfully catches booster after Starship rocket launch",
-      "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
-      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2026-12-21T22:13:31Z"
+      "publishedAt": "2026-12-22T01:37:01Z"
     },
     {
       "category": "Science & Tech",
@@ -178,17 +169,35 @@
       "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
       "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
       "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg",
-      "publishedAt": "2026-12-21T19:12:03Z"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e11e/live/72fe1520-fdb8-11f1-8746-d5eb850fe69a.jpg",
+      "publishedAt": "2026-12-22T03:36:05Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Science",
-      "title": "Winter storm threatens holiday travel in US",
-      "summary": "After Washington state was hit by a snowstorm over the weekend, the winter weather is expected to move eastward hitting parts of the Midwest and East Coast of the United States.",
-      "url": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6a7/live/34f0d2e0-fd68-11f1-83aa-1be806eb3ef7.jpg",
-      "publishedAt": "2026-12-21T18:03:26Z"
+      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+      "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg",
+      "publishedAt": "2026-12-22T01:03:42Z"
+    },
+    {
+      "category": "Science & Tech",
+      "source": "BBC Science",
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
+      "publishedAt": "2026-12-21T23:06:49Z"
+    },
+    {
+      "category": "Science & Tech",
+      "source": "BBC Technology",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
+      "publishedAt": "2026-12-22T02:55:57Z"
     },
     {
       "category": "Science & Tech",
@@ -203,19 +212,10 @@
       "category": "Science & Tech",
       "source": "BBC Technology",
       "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
       "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
       "publishedAt": "2026-12-21T20:46:23Z"
-    },
-    {
-      "category": "Science & Tech",
-      "source": "BBC Technology",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
-      "publishedAt": "2026-12-21T15:54:41Z"
     }
   ],
   "feedErrors": [
