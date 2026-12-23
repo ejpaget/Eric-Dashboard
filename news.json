@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-23T10:50:53.954992Z",
+  "updatedAt": "2026-12-23T17:51:34.431329Z",
   "stories": [
+    {
+      "category": "Local",
+      "source": "Legacy | Obituary",
+      "title": "Leo Granucci Obituary (1938 - 2026) - Grass Valley, CA - The Union - Legacy | Obituary",
+      "summary": "Leo Granucci Obituary (1938 - 2026) - Grass Valley, CA - The Union Legacy | Obituary",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNko1SW5KRFM1dzg1VC1oWTJqTWtNV240TWI3aHNTZFFQWS1hOVZ2S2stdloyeEtET19sYWpraFN4T2U1UVloel81TW01ZkZSU256Znc1VFZtY3pxY3ZGdEtLSGxBWG1aemhZRXhvOHNxbW1kSU9xT0Y3VFlqVDFhcldEU0llT0JSWExRMA?oc=5",
+      "imageUrl": "",
+      "publishedAt": "2026-12-23T11:44:24Z"
+    },
     {
       "category": "Local",
       "source": "Facebook",
@@ -18,15 +27,6 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMkktQlhIXzJITXloZ18tcG9uazFjQzZ4djQzRENiLS16aG1sMktVWGZ3VHJwYTlCZW9mMzdWTUdxc2xGd0ZnV1pSNjZ2MGh3Mng1dy1mR1RxMEZDamd1bWd3Z2N0eEdjYXI5bzNwZEdmT2tseVFNa2F4U1NkSy1kQmJyTV92bWt1NnVwag?oc=5",
       "imageUrl": "",
       "publishedAt": "2026-12-03T08:00:00Z"
-    },
-    {
-      "category": "Local",
-      "source": "Legacy | Obituary",
-      "title": "Philip Driver Obituary (1946 - 2026) - Grass Valley, CA - Merced Sun Star - Legacy | Obituary",
-      "summary": "Philip Driver Obituary (1946 - 2026) - Grass Valley, CA - Merced Sun Star Legacy | Obituary",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb3NKWGxmOVZRQno2ZnZSaWZldlk2MWFWRTNCZktTOVYyVUxPTnNxUFh3V1AyUGxYWktHSUg1QlE4cXphVlE5eDdKbFNubjk1dHVoXzVxdTR0NkZvQ2JMUGo4cmFwdU4xUXBCdlN0cjRkMHFCQkNkTWJ0SndGTi1vbHNLTmFyT0lhc1RQMlBvdVV6ZnRS?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-12-14T17:34:00Z"
     },
     {
       "category": "Local",
@@ -58,29 +58,38 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
-      "publishedAt": "2026-12-23T01:08:35Z"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2026-12-23T06:15:28Z"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b594/live/ced442c0-febc-11f1-b629-6b90790b66f4.jpg",
-      "publishedAt": "2026-12-23T10:15:38Z"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
+      "publishedAt": "2026-12-23T13:37:26Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9895/live/db09fee0-fee4-11f1-9964-5fae67907ab3.jpg",
+      "publishedAt": "2026-12-23T16:02:19Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg",
+      "publishedAt": "2026-12-23T16:56:28Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-23T12:36:17Z"
     },
     {
       "category": "World",
@@ -94,20 +103,20 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
-      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2d5/live/450d3510-fdfe-11f1-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2026-12-23T00:36:26Z"
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg",
+      "publishedAt": "2026-12-23T16:54:36Z"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97d6/live/ff938440-fea6-11f1-9254-ef00a0bb8b1e.jpg",
-      "publishedAt": "2026-12-23T09:34:19Z"
+      "category": "Science & Tech",
+      "source": "BBC Science",
+      "title": "Severe weather threatens busy US holiday travel",
+      "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4400/live/2a300160-fede-11f1-83aa-1be806eb3ef7.jpg",
+      "publishedAt": "2026-12-23T12:54:11Z"
     },
     {
       "category": "Science & Tech",
@@ -129,12 +138,12 @@
     },
     {
       "category": "Science & Tech",
-      "source": "BBC Science",
-      "title": "Mistletoe claims world record for its super-sized genome",
-      "summary": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order.",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7131/live/021d8bf0-f940-11f1-8195-9b194497d3ab.jpg",
-      "publishedAt": "2026-12-23T06:00:05Z"
+      "source": "BBC Technology",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-23T12:36:17Z"
     },
     {
       "category": "Science & Tech",
@@ -153,15 +162,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
       "publishedAt": "2026-12-23T00:01:37Z"
-    },
-    {
-      "category": "Science & Tech",
-      "source": "BBC Technology",
-      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
-      "publishedAt": "2026-12-22T17:21:29Z"
     }
   ],
   "feedErrors": [
