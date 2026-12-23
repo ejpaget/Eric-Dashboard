@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T03:36:42.535457Z",
+  "updatedAt": "2026-12-23T10:50:53.954992Z",
   "stories": [
     {
       "category": "Local",
@@ -39,21 +39,21 @@
     },
     {
       "category": "Local",
-      "source": "ABC10",
-      "title": "Five people treated after hazardous materials spill in Grass Valley - ABC10",
-      "summary": "Five people treated after hazardous materials spill in Grass Valley ABC10",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQkJuS2xBbkdjWjh1TFBtYXQwa0M4OUZoZ3VJRDJuU1A1WlRoOFE4ZEZKT3VhRGwzcFhZM3FVMmhKaTUyMk1DNXVpYy1TU0tkTzZNYURIeGV6ZS1zazB4QWpQRFdLQWFUNlVWOUhxTUJlQ05DTWI4ZXo5cS1IYllrM2tRSlFJTFVPTVBWMXpHSXNMcW1LU1RJd1AzQkFkRnBjdWdfMEpjRFQzSDFEVFk5QTl3eXpCVXp4LU5vdGJ4Y2JhRF9ubWZwQllmS0xaSXRMdVA5UEt5eWFLeXNxZElYMVJSOHFRTHNXQzFURGZCQXowUQ?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-11-24T08:00:00Z"
-    },
-    {
-      "category": "Local",
       "source": "Nevada County (.gov)",
       "title": "News Flash Archive - Election Operations Move to Ballot Processing Center in Grass Valley Friday, Oct. 2 - Nevada County (.gov)",
       "summary": "News Flash Archive - Election Operations Move to Ballot Processing Center in Grass Valley Friday, Oct. 2 Nevada County (.gov)",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84N0wzUmJ4eHl6RGhudHlWa1R2QlJ3NmROaE9tVVVHZGJQcGhGTnJPcHVibk9JamNLWkNpVmZ1UkVqbHVYWl9aeElnbkIwWWVVbGdIbFB3UmoydExBYzZzeE1ocUdfTEVYeGJR?oc=5",
       "imageUrl": "",
       "publishedAt": "2026-09-29T20:28:23Z"
+    },
+    {
+      "category": "Local",
+      "source": "ABC10",
+      "title": "Five people treated after hazardous materials spill in Grass Valley - ABC10",
+      "summary": "Five people treated after hazardous materials spill in Grass Valley ABC10",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQkJuS2xBbkdjWjh1TFBtYXQwa0M4OUZoZ3VJRDJuU1A1WlRoOFE4ZEZKT3VhRGwzcFhZM3FVMmhKaTUyMk1DNXVpYy1TU0tkTzZNYURIeGV6ZS1zazB4QWpQRFdLQWFUNlVWOUhxTUJlQ05DTWI4ZXo5cS1IYllrM2tRSlFJTFVPTVBWMXpHSXNMcW1LU1RJd1AzQkFkRnBjdWdfMEpjRFQzSDFEVFk5QTl3eXpCVXp4LU5vdGJ4Y2JhRF9ubWZwQllmS0xaSXRMdVA5UEt5eWFLeXNxZElYMVJSOHFRTHNXQzFURGZCQXowUQ?oc=5",
+      "imageUrl": "",
+      "publishedAt": "2026-11-24T08:00:00Z"
     },
     {
       "category": "World",
@@ -67,74 +67,83 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
-      "publishedAt": "2026-12-22T20:13:34Z"
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-23T06:15:28Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "What we know about Ukraine's new ballistic missile",
-      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2026-12-22T20:04:03Z"
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b594/live/ced442c0-febc-11f1-b629-6b90790b66f4.jpg",
+      "publishedAt": "2026-12-23T10:15:38Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
-      "publishedAt": "2026-12-22T21:32:03Z"
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-23T08:03:46Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
-      "publishedAt": "2026-12-22T17:58:06Z"
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2d5/live/450d3510-fdfe-11f1-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-23T00:36:26Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-      "publishedAt": "2026-12-22T14:38:28Z"
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97d6/live/ff938440-fea6-11f1-9254-ef00a0bb8b1e.jpg",
+      "publishedAt": "2026-12-23T09:34:19Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Science",
-      "title": "SpaceX completes first full recovery of Starship rocket",
-      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-      "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8246/live/1e373bf0-fe6e-11f1-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2026-12-23T01:19:18Z"
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-23T10:18:51Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Science",
-      "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
-      "summary": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
-      "url": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c4a/live/db051d00-f87a-11f1-8602-43a0ec90194e.jpg",
-      "publishedAt": "2026-12-23T00:10:34Z"
+      "title": "Final supermoon of 2026 to brighten UK skies tonight",
+      "summary": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
+      "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1b8/live/e1234b20-ee35-11f1-9d3a-1beaa81e5006.jpg",
+      "publishedAt": "2026-12-23T09:18:38Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Science",
-      "title": "Severe weather threatens busy US holiday travel",
-      "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/611b/live/91704330-fe48-11f1-8cef-45f1626873d5.jpg",
-      "publishedAt": "2026-12-23T00:07:08Z"
+      "title": "Mistletoe claims world record for its super-sized genome",
+      "summary": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order.",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7131/live/021d8bf0-f940-11f1-8195-9b194497d3ab.jpg",
+      "publishedAt": "2026-12-23T06:00:05Z"
+    },
+    {
+      "category": "Science & Tech",
+      "source": "BBC Technology",
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
+      "publishedAt": "2026-12-23T09:57:01Z"
     },
     {
       "category": "Science & Tech",
@@ -153,15 +162,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
       "publishedAt": "2026-12-22T17:21:29Z"
-    },
-    {
-      "category": "Science & Tech",
-      "source": "BBC Technology",
-      "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
-      "publishedAt": "2026-12-22T11:56:42Z"
     }
   ],
   "feedErrors": [
