@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-24T10:13:30.194602Z",
+  "updatedAt": "2026-12-24T17:25:19.135778Z",
   "stories": [
-    {
-      "category": "Local",
-      "source": "Legacy | Obituary",
-      "title": "Leo Granucci Obituary (1938 - 2026) - Grass Valley, CA - The Union - Legacy | Obituary",
-      "summary": "Leo Granucci Obituary (1938 - 2026) - Grass Valley, CA - The Union Legacy | Obituary",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNko1SW5KRFM1dzg1VC1oWTJqTWtNV240TWI3aHNTZFFQWS1hOVZ2S2stdloyeEtET19sYWpraFN4T2U1UVloel81TW01ZkZSU256Znc1VFZtY3pxY3ZGdEtLSGxBWG1aemhZRXhvOHNxbW1kSU9xT0Y3VFlqVDFhcldEU0llT0JSWExRMA?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-12-23T11:44:24Z"
-    },
     {
       "category": "Local",
       "source": "Facebook",
@@ -39,6 +30,15 @@
     },
     {
       "category": "Local",
+      "source": "Legacy | Obituary",
+      "title": "Philip Driver Obituary (1946 - 2026) - Grass Valley, CA - Merced Sun Star - Legacy | Obituary",
+      "summary": "Philip Driver Obituary (1946 - 2026) - Grass Valley, CA - Merced Sun Star Legacy | Obituary",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb3NKWGxmOVZRQno2ZnZSaWZldlk2MWFWRTNCZktTOVYyVUxPTnNxUFh3V1AyUGxYWktHSUg1QlE4cXphVlE5eDdKbFNubjk1dHVoXzVxdTR0NkZvQ2JMUGo4cmFwdU4xUXBCdlN0cjRkMHFCQkNkTWJ0SndGTi1vbHNLTmFyT0lhc1RQMlBvdVV6ZnRS?oc=5",
+      "imageUrl": "",
+      "publishedAt": "2026-12-14T08:00:00Z"
+    },
+    {
+      "category": "Local",
       "source": "MaxPreps",
       "title": "Videos - Nevada Union Miners (Grass Valley, CA) Basketball - MaxPreps",
       "summary": "Videos - Nevada Union Miners (Grass Valley, CA) Basketball MaxPreps",
@@ -58,92 +58,101 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-      "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
-      "publishedAt": "2026-12-24T08:44:03Z"
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "summary": "Russian President Vladimir Putin said there were \"some minor violations, but they are of no significant consequence\".",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-24T17:14:35Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "US and China agree to extend trade truce by six months",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-      "publishedAt": "2026-12-24T04:50:47Z"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a33/live/2a8196d0-ff6d-11f1-857b-116d6e26972c.jpg",
-      "publishedAt": "2026-12-23T23:54:02Z"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
+      "publishedAt": "2026-12-24T12:52:12Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-24T15:31:12Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1155/live/9e1df120-ffb2-11f1-8339-b1ccc0a8b0b9.jpg",
+      "publishedAt": "2026-12-24T16:58:08Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-24T16:40:54Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg",
+      "publishedAt": "2026-12-24T14:22:48Z"
+    },
+    {
+      "category": "Science & Tech",
+      "source": "BBC Science",
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
       "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg",
-      "publishedAt": "2026-12-24T01:46:12Z"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-      "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4598/live/0e6a4550-feb4-11f1-9254-ef00a0bb8b1e.jpg",
-      "publishedAt": "2026-12-23T19:55:03Z"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-      "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a38e/live/7bffbb50-ff80-11f1-83aa-1be806eb3ef7.png",
-      "publishedAt": "2026-12-24T03:20:17Z"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3401/live/a9730cb0-ff97-11f1-9dfe-497ae87e6995.jpg",
+      "publishedAt": "2026-12-24T14:53:43Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Science",
-      "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
-      "summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
-      "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f229/live/dbc7a030-fefd-11f1-9fa6-cf13276c3d88.jpg",
-      "publishedAt": "2026-12-24T02:24:17Z"
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg",
+      "publishedAt": "2026-12-24T14:22:48Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Science",
-      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg",
-      "publishedAt": "2026-12-24T01:46:12Z"
-    },
-    {
-      "category": "Science & Tech",
-      "source": "BBC Science",
-      "title": "Severe weather threatens busy US holiday travel",
-      "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4400/live/2a300160-fede-11f1-83aa-1be806eb3ef7.jpg",
-      "publishedAt": "2026-12-23T12:54:11Z"
+      "title": "Final supermoon of 2026 lights up sky across Scotland",
+      "summary": "BBC Weather Watchers caught a glimpse of the Cold Moon between the clouds on Wednesday.",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3244/live/68fd1b20-ff84-11f1-9fa0-6d7365de9e4a.jpg",
+      "publishedAt": "2026-12-24T11:02:29Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Technology",
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-24T16:40:54Z"
+    },
+    {
+      "category": "Science & Tech",
+      "source": "BBC Technology",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a33/live/2a8196d0-ff6d-11f1-857b-116d6e26972c.jpg",
-      "publishedAt": "2026-12-23T23:54:02Z"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
+      "publishedAt": "2026-12-24T12:52:12Z"
     },
     {
       "category": "Science & Tech",
@@ -153,15 +162,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
       "publishedAt": "2026-12-23T12:36:17Z"
-    },
-    {
-      "category": "Science & Tech",
-      "source": "BBC Technology",
-      "title": "Why new US chip controls will be all but impossible to enforce",
-      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
-      "publishedAt": "2026-12-23T09:57:01Z"
     }
   ],
   "feedErrors": [
