@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T03:10:10.668424Z",
+  "updatedAt": "2026-12-24T10:13:30.194602Z",
   "stories": [
     {
       "category": "Local",
@@ -35,7 +35,16 @@
       "summary": "Happening Now – December 2026 YubaNet",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9oc2pzcm0xTzFQM2FwTlpqMFNxN0J6M1VlejljMnQxaFVJT3g1ZXRRenpodE1hYnJMOXRtTXZtNzBka0g2dWJiSg?oc=5",
       "imageUrl": "",
-      "publishedAt": "1970-01-01T00:00:00Z"
+      "publishedAt": "2026-12-01T08:00:00Z"
+    },
+    {
+      "category": "Local",
+      "source": "MaxPreps",
+      "title": "Videos - Nevada Union Miners (Grass Valley, CA) Basketball - MaxPreps",
+      "summary": "Videos - Nevada Union Miners (Grass Valley, CA) Basketball MaxPreps",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMkhCY1BMWWtmanFRWmN5MU40T3NleHRocF9xazFHZ0t5YmRZTVdTTTl6WTJ1X3JWdl9nQm9RSEpQcy02ZW1DNk5fR0JDcTJxb1lxRV9HdkxTTFJlVk1xSDFfM0hvdkdXcVU4dzVhUlN1OHQ1WDUzNlZKMG1MWVk2cmY2UlJtWWRxQVBER1JQdnlPbWFMWXJjbnhzR3BEUlhTVVZiTkxlTkRlVzF5MV9sUURwVkx6STJUS051VTl2b053a0RaSjFKcHB3?oc=5",
+      "imageUrl": "",
+      "publishedAt": "2026-12-16T15:12:22Z"
     },
     {
       "category": "Local",
@@ -47,22 +56,13 @@
       "publishedAt": "2026-09-29T20:28:23Z"
     },
     {
-      "category": "Local",
-      "source": "ABC10",
-      "title": "Five people treated after hazardous materials spill in Grass Valley - ABC10",
-      "summary": "Five people treated after hazardous materials spill in Grass Valley ABC10",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQkJuS2xBbkdjWjh1TFBtYXQwa0M4OUZoZ3VJRDJuU1A1WlRoOFE4ZEZKT3VhRGwzcFhZM3FVMmhKaTUyMk1DNXVpYy1TU0tkTzZNYURIeGV6ZS1zazB4QWpQRFdLQWFUNlVWOUhxTUJlQ05DTWI4ZXo5cS1IYllrM2tRSlFJTFVPTVBWMXpHSXNMcW1LU1RJd1AzQkFkRnBjdWdfMEpjRFQzSDFEVFk5QTl3eXpCVXp4LU5vdGJ4Y2JhRF9ubWZwQllmS0xaSXRMdVA5UEt5eWFLeXNxZElYMVJSOHFRTHNXQzFURGZCQXowUQ?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-11-24T08:00:00Z"
-    },
-    {
       "category": "World",
       "source": "BBC News",
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
-      "publishedAt": "2026-12-23T18:43:15Z"
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+      "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
+      "publishedAt": "2026-12-24T08:44:03Z"
     },
     {
       "category": "World",
@@ -71,7 +71,7 @@
       "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-      "publishedAt": "2026-12-24T00:39:29Z"
+      "publishedAt": "2026-12-24T04:50:47Z"
     },
     {
       "category": "World",
@@ -79,7 +79,7 @@
       "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
       "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a33/live/2a8196d0-ff6d-11f1-857b-116d6e26972c.jpg",
       "publishedAt": "2026-12-23T23:54:02Z"
     },
     {
@@ -94,7 +94,7 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
       "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
       "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4598/live/0e6a4550-feb4-11f1-9254-ef00a0bb8b1e.jpg",
@@ -103,11 +103,11 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg",
-      "publishedAt": "2026-12-23T16:02:19Z"
+      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a38e/live/7bffbb50-ff80-11f1-83aa-1be806eb3ef7.png",
+      "publishedAt": "2026-12-24T03:20:17Z"
     },
     {
       "category": "Science & Tech",
@@ -142,7 +142,7 @@
       "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
       "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a33/live/2a8196d0-ff6d-11f1-857b-116d6e26972c.jpg",
       "publishedAt": "2026-12-23T23:54:02Z"
     },
     {
