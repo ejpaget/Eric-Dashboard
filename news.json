@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:55:04.085020Z",
+  "updatedAt": "2026-12-26T02:14:13.574795Z",
   "stories": [
     {
       "category": "Local",
@@ -58,11 +58,11 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-      "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
-      "publishedAt": "2026-12-25T21:14:34Z"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+      "publishedAt": "2026-12-26T02:03:46Z"
     },
     {
       "category": "World",
@@ -110,6 +110,60 @@
       "publishedAt": "2026-12-24T19:16:27Z"
     },
     {
+      "category": "Sports",
+      "source": "ESPN",
+      "title": "Follow live: Rams hold lead after Blake Corum's TD rush",
+      "summary": "null",
+      "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T01:58:23Z"
+    },
+    {
+      "category": "Sports",
+      "source": "ESPN",
+      "title": "Trent to sign with Blazers after being released by Bucks, sources say",
+      "summary": "The Bucks released Gary Trent Jr. on Friday and Trent now intends to sign a veteran minimum deal with the Trail Blazers, sources told ESPN.",
+      "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T01:17:56Z"
+    },
+    {
+      "category": "Sports",
+      "source": "ESPN",
+      "title": "Schottenheimer: Cowboys' scout team cards found, not game plan",
+      "summary": "Cowboys coach Brian Schottenheimer said the team left a packet of scout team cards inside Ford Field, not their game plan, as had been previously reported.",
+      "url": "https://www.espn.com/nfl/story/_/id/50880331/schottenheimer-cowboys-scout-team-cards-found-not-game-plan",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T01:17:56Z"
+    },
+    {
+      "category": "Sports",
+      "source": "ESPN",
+      "title": "Packers' Franklin adamant he did not try to injure Bears RB Monangai",
+      "summary": "Packers LB Zaire Franklin was adamant he didn't twist RB Kyle Monangai's leg in a play that many Bears players called dirty and that resulted in a knee injury.",
+      "url": "https://www.espn.com/nfl/story/_/id/50880467/packers-franklin-adamant-did-not-try-injure-monangai",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T01:17:56Z"
+    },
+    {
+      "category": "Sports",
+      "source": "ESPN",
+      "title": "Seahawks RB Mixon to play for first time in 23 months vs. Rams",
+      "summary": "Seahawks elevated RB Joe Mixon off their practice squad, and he played against the Rams on Friday night.",
+      "url": "https://www.espn.com/nfl/story/_/id/50880005/seahawks-elevate-mixon-practice-squad-play-vs-rams",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T01:17:56Z"
+    },
+    {
+      "category": "Sports",
+      "source": "ESPN",
+      "title": "KAT 'surprised' by timing of Knicks' extension, happy to stay with 'brother' Brunson",
+      "summary": "Karl-Anthony Towns said he was 'surprised' by the timing of the Knicks' four-year, $220 million extension after the team made the shocking statement in October that it was halting talks.",
+      "url": "https://www.espn.com/nba/story/_/id/50880554/knicks-towns-surprised-timing-contract-extension",
+      "imageUrl": "",
+      "publishedAt": "2026-12-26T01:17:56Z"
+    },
+    {
       "category": "Science & Tech",
       "source": "BBC Science",
       "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
@@ -139,6 +193,15 @@
     {
       "category": "Science & Tech",
       "source": "BBC Technology",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
+      "publishedAt": "2026-12-26T00:15:05Z"
+    },
+    {
+      "category": "Science & Tech",
+      "source": "BBC Technology",
       "title": "China warns of global economic chaos over US chip law",
       "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
@@ -153,18 +216,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
       "publishedAt": "2026-12-24T16:40:54Z"
-    },
-    {
-      "category": "Science & Tech",
-      "source": "BBC Technology",
-      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
-      "publishedAt": "2026-12-24T12:52:12Z"
     }
   ],
-  "feedErrors": [
-    "ESPN: no element found: line 1, column 0"
-  ]
+  "feedErrors": []
 }
