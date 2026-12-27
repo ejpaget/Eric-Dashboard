@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-27T02:49:00.508459Z",
+  "updatedAt": "2026-12-27T10:04:20.764198Z",
   "stories": [
-    {
-      "category": "Local",
-      "source": "Legacy | Obituary",
-      "title": "Leo Granucci Obituary (1938 - 2026) - Grass Valley, CA - The Union - Legacy | Obituary",
-      "summary": "Leo Granucci Obituary (1938 - 2026) - Grass Valley, CA - The Union Legacy | Obituary",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNko1SW5KRFM1dzg1VC1oWTJqTWtNV240TWI3aHNTZFFQWS1hOVZ2S2stdloyeEtET19sYWpraFN4T2U1UVloel81TW01ZkZSU256Znc1VFZtY3pxY3ZGdEtLSGxBWG1aemhZRXhvOHNxbW1kSU9xT0Y3VFlqVDFhcldEU0llT0JSWExRMA?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-12-23T11:44:24Z"
-    },
     {
       "category": "Local",
       "source": "TheUnion.com",
@@ -22,11 +13,20 @@
     {
       "category": "Local",
       "source": "KCRA",
-      "title": "Bear takes tumble going after bird feeder in Grass Valley - KCRA",
-      "summary": "Bear takes tumble going after bird feeder in Grass Valley KCRA",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMkktQlhIXzJITXloZ18tcG9uazFjQzZ4djQzRENiLS16aG1sMktVWGZ3VHJwYTlCZW9mMzdWTUdxc2xGd0ZnV1pSNjZ2MGh3Mng1dy1mR1RxMEZDamd1bWd3Z2N0eEdjYXI5bzNwZEdmT2tseVFNa2F4U1NkSy1kQmJyTV92bWt1NnVwag?oc=5",
+      "title": "4 people arrested in relation to man's death at Grass Valley park - KCRA",
+      "summary": "4 people arrested in relation to man's death at Grass Valley park KCRA",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVURzaEtWZDU5RzdOQ3pieWhrQ3RPRXpDTF9QNnk4dk8xMDB6ZTVsN1VFWkR4Ny02cXA3UnU0NXV6RDBhUTExay1YQUc0NHM2dU5BR0c1TlEzYUZKQ0hZYXJhX1lZWV9zN2RhQzF5MVJGU0h3MFA5aHE2VjlHVmM5VmdISjlIazFBX2EtWg?oc=5",
       "imageUrl": "",
-      "publishedAt": "2026-12-03T08:00:00Z"
+      "publishedAt": "2026-10-28T07:00:00Z"
+    },
+    {
+      "category": "Local",
+      "source": "Nevada County, CA (.gov)",
+      "title": "News Flash Archive - Election Operations Move to Ballot Processing Center in Grass Valley Friday, Oct. 2 - Nevada County, CA (.gov)",
+      "summary": "News Flash Archive - Election Operations Move to Ballot Processing Center in Grass Valley Friday, Oct. 2 Nevada County, CA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84N0wzUmJ4eHl6RGhudHlWa1R2QlJ3NmROaE9tVVVHZGJQcGhGTnJPcHVibk9JamNLWkNpVmZ1UkVqbHVYWl9aeElnbkIwWWVVbGdIbFB3UmoydExBYzZzeE1ocUdfTEVYeGJR?oc=5",
+      "imageUrl": "",
+      "publishedAt": "2026-09-29T20:28:23Z"
     },
     {
       "category": "Local",
@@ -39,39 +39,48 @@
     },
     {
       "category": "Local",
-      "source": "MaxPreps",
-      "title": "Videos - Nevada Union Miners (Grass Valley, CA) Basketball - MaxPreps",
-      "summary": "Videos - Nevada Union Miners (Grass Valley, CA) Basketball MaxPreps",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMkhCY1BMWWtmanFRWmN5MU40T3NleHRocF9xazFHZ0t5YmRZTVdTTTl6WTJ1X3JWdl9nQm9RSEpQcy02ZW1DNk5fR0JDcTJxb1lxRV9HdkxTTFJlVk1xSDFfM0hvdkdXcVU4dzVhUlN1OHQ1WDUzNlZKMG1MWVk2cmY2UlJtWWRxQVBER1JQdnlPbWFMWXJjbnhzR3BEUlhTVVZiTkxlTkRlVzF5MV9sUURwVkx6STJUS051VTl2b053a0RaSjFKcHB3?oc=5",
+      "source": "ABC10",
+      "title": "Why Flock cameras were reinstalled in Grass Valley after police suspended their use - ABC10",
+      "summary": "Why Flock cameras were reinstalled in Grass Valley after police suspended their use ABC10",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOVlhEN0xtby13aVBScF9JWjVwOEdPNVk1eVBrTzR5WHFsQTMyVTItaVdYUGpNNUxHeGxYcVYwSE4tNGoxeTZwM0ExWmlLRHpzNUdPckZJa3d2MGU5YWxsLTFDMTZFNG9UZy1Ya2ZJQlVZSTdmV1NPNFBMRVN3eE45QTBMbXVVLWxfOHpZd05tRjBOcEZvQk83Zmxra3Y1U1RzSVlRRmp3MnoyM3g0X0h0MjEtcTZYYXctaUw0LXEzNzZlaEFxZ1luSUVyMk05WUJHRWpIaGN6Y05LN2ZmYUlTVHIwYWh5M19JVWtfOXFoTGZsVFlZVWpEUFlzeS00X0lKNHk4Qw?oc=5",
       "imageUrl": "",
-      "publishedAt": "2026-12-16T15:12:22Z"
+      "publishedAt": "2026-09-08T07:00:00Z"
     },
     {
       "category": "Local",
-      "source": "Nevada County, CA (.gov)",
-      "title": "News Flash Archive - Election Operations Move to Ballot Processing Center in Grass Valley Friday, Oct. 2 - Nevada County, CA (.gov)",
-      "summary": "News Flash Archive - Election Operations Move to Ballot Processing Center in Grass Valley Friday, Oct. 2 Nevada County, CA (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84N0wzUmJ4eHl6RGhudHlWa1R2QlJ3NmROaE9tVVVHZGJQcGhGTnJPcHVibk9JamNLWkNpVmZ1UkVqbHVYWl9aeElnbkIwWWVVbGdIbFB3UmoydExBYzZzeE1ocUdfTEVYeGJR?oc=5",
+      "source": "Legacy | Obituary",
+      "title": "Philip Driver Obituary (1946 - 2026) - Grass Valley, CA - Merced Sun Star - Legacy | Obituary",
+      "summary": "Philip Driver Obituary (1946 - 2026) - Grass Valley, CA - Merced Sun Star Legacy | Obituary",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb3NKWGxmOVZRQno2ZnZSaWZldlk2MWFWRTNCZktTOVYyVUxPTnNxUFh3V1AyUGxYWktHSUg1QlE4cXphVlE5eDdKbFNubjk1dHVoXzVxdTR0NkZvQ2JMUGo4cmFwdU4xUXBCdlN0cjRkMHFCQkNkTWJ0SndGTi1vbHNLTmFyT0lhc1RQMlBvdVV6ZnRS?oc=5",
       "imageUrl": "",
-      "publishedAt": "2026-09-29T20:28:23Z"
+      "publishedAt": "2026-12-14T08:00:00Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
-      "publishedAt": "2026-12-27T00:38:41Z"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg",
+      "publishedAt": "2026-12-27T06:48:17Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
       "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
       "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg",
-      "publishedAt": "2026-12-27T00:40:13Z"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+      "publishedAt": "2026-12-27T09:13:58Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
+      "publishedAt": "2026-12-27T08:33:11Z"
     },
     {
       "category": "World",
@@ -94,74 +103,20 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
-      "publishedAt": "2026-12-26T19:03:59Z"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "title": "Beirut flights to resume after street protests stopped air travel",
       "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
       "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
-      "publishedAt": "2026-12-26T23:03:13Z"
+      "publishedAt": "2026-12-27T09:18:03Z"
     },
     {
-      "category": "Sports",
-      "source": "ESPN",
-      "title": "Photo appears to show Bryant's left knee down in critical play of Broncos' loss",
-      "summary": "A photo published by The Denver Post appears to show Broncos veteran Pat Bryant's left knee was down, as Buffalo Bills safety Cole Bishop grabbed the receiver's left arm, before a fumble in his team's 24-20 loss to the Buffalo Bills on Friday.",
-      "url": "https://www.espn.com/nfl/story/_/id/50887067/photo-shows-bryant-knee-fumble-broncos-loss",
-      "imageUrl": "",
-      "publishedAt": "2026-12-27T02:15:48Z"
-    },
-    {
-      "category": "Sports",
-      "source": "ESPN",
-      "title": "Family affair: Bielema gets mayo bath with wife, kids after Illinois wins Duke's Bowl",
-      "summary": "Illinois defeated North Carolina 35-14 in the Duke's Mayo Bowl, earning head coach Bret Bielema and his family the game's traditional postgame mayonnaise bath.",
-      "url": "https://www.espn.com/college-football/story/_/id/50887552/illinois-tops-unc-duke-bowl-bielema-family-get-mayo-bath",
-      "imageUrl": "",
-      "publishedAt": "2026-12-27T02:15:48Z"
-    },
-    {
-      "category": "Sports",
-      "source": "ESPN",
-      "title": "All-Big Ten receiver Marsh leaves Indiana, declares for NFL draft",
-      "summary": "Indiana wide receiver Nick Marsh, who transferred to join the Hoosiers from Michigan State last offseason, declared for the 2027 NFL draft Saturday, announcing his decision on social media after a season in which he earned second-team All-Big Ten honors.",
-      "url": "https://www.espn.com/college-football/story/_/id/50887926/indiana-nick-marsh-leaves-hoosiers-declares-nfl-draft",
-      "imageUrl": "",
-      "publishedAt": "2026-12-27T02:15:48Z"
-    },
-    {
-      "category": "Sports",
-      "source": "ESPN",
-      "title": "Short-handed Giants will be without Banks, Adebo against Lions on MNF",
-      "summary": "The New York Giants, who are closing in on an NFC East title, will be without their three top cornerbacks Monday night against the potent Detroit Lions after Deonte Banks and Paulson Adebo were ruled out because of injuries.",
-      "url": "https://www.espn.com/nfl/story/_/id/50886865/giants-banks-adebo-lions-mnf",
-      "imageUrl": "",
-      "publishedAt": "2026-12-27T02:15:48Z"
-    },
-    {
-      "category": "Sports",
-      "source": "ESPN",
-      "title": "Pistons' Collins exits with ankle injury, adding to team's injury woes",
-      "summary": "Already without Cade Cunningham and Jalen Duren, the Pistons lost forward John Collins to a left ankle injury in the opening minute against the Bulls on Saturday.",
-      "url": "https://www.espn.com/nba/story/_/id/50888189/pistons-john-collins-exits-adding-team-injury-woes",
-      "imageUrl": "",
-      "publishedAt": "2026-12-27T02:15:48Z"
-    },
-    {
-      "category": "Sports",
-      "source": "ESPN",
-      "title": "Kearse rooting for Jets' Bailey to break his rookie sack record",
-      "summary": "Jevon Kearse is amazed that his single-season sack record for rookies has stood for 26 seasons, and now he's ready to hand it off. His message to Jets edge rusher David Bailey: Come get it, kid.",
-      "url": "https://www.espn.com/nfl/story/_/id/50885422/kearse-rooting-jets-bailey-break-rookie-sack-record",
-      "imageUrl": "",
-      "publishedAt": "2026-12-27T02:15:48Z"
+      "category": "Science & Tech",
+      "source": "BBC Science",
+      "title": "Can putting away digital screens make for a happier life?",
+      "summary": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d28/live/78c0ad80-fbbd-11f1-9370-d5018922a27d.jpg",
+      "publishedAt": "2026-12-27T06:38:24Z"
     },
     {
       "category": "Science & Tech",
@@ -180,15 +135,6 @@
       "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a63/live/3cd8e7c0-ffa9-11f1-b462-6bbda1ac84cb.jpg",
       "publishedAt": "2026-12-25T09:14:22Z"
-    },
-    {
-      "category": "Science & Tech",
-      "source": "BBC Science",
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
-      "publishedAt": "2026-12-25T01:21:15Z"
     },
     {
       "category": "Science & Tech",
@@ -219,6 +165,7 @@
     }
   ],
   "feedErrors": [
-    "The Union: HTTP Error 429: Too Many Requests"
+    "The Union: HTTP Error 429: Too Many Requests",
+    "ESPN: no element found: line 1, column 0"
   ]
 }
