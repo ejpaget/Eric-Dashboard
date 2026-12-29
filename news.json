@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-29T10:45:49.469260Z",
+  "updatedAt": "2026-12-29T18:44:43.209356Z",
   "stories": [
+    {
+      "category": "Local",
+      "source": "YubaNet",
+      "title": "California Highway Patrol launches a focused effort to reduce DUI-related fatal and injury traffic crashes - YubaNet",
+      "summary": "California Highway Patrol launches a focused effort to reduce DUI-related fatal and injury traffic crashes YubaNet",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSi1NMkxtUkl0S2JLRDJiWGZwcjJWcENDOW4wNklfcG5CU09EYzlOYnRxUFVsblFrV3dYUFJpV1h1WkFGN3o0UlFVV3l1Q2I2YVg2Z3ZUSFNtRWthc0lMUjdwTWVxZk9hN3FudUFlb2RER0FJbHpqT0xIcVJVckQ4RW1PSnNfUlVVUndkVk9ieUZvNHZuQ01FMloydFFsQUswR0xDN29uSHdpVFZPeHgxZWlzYUprT2xBMlVnSUM0bW9aMW8tb3FRdTdBZFlyQzlBR2c?oc=5",
+      "imageUrl": "",
+      "publishedAt": "2026-12-29T15:01:51Z"
+    },
     {
       "category": "Local",
       "source": "WorldAtlas",
@@ -30,15 +39,6 @@
     },
     {
       "category": "Local",
-      "source": "Gold Mountain California News",
-      "title": "More about them roundabouts - Gold Mountain California News",
-      "summary": "More about them roundabouts Gold Mountain California News",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16TDQ3XzdFTHRCd1pJal9SN2RIMmtERUVxTjlPMmZfeUVid2JhVGFvV3BScTBkU1JEQVNrS1BSM09wN0pDMjhuM09UUHRSYzA2cXNaaUY3UkZkUVNNQzcycHhjcGpFbXlHQXVOZWxkLWhSSERtM0lDLU5Caw?oc=5",
-      "imageUrl": "",
-      "publishedAt": "2026-12-28T13:00:00Z"
-    },
-    {
-      "category": "Local",
       "source": "ABC10",
       "title": "Five people treated after hazardous materials spill in Grass Valley - ABC10",
       "summary": "Five people treated after hazardous materials spill in Grass Valley ABC10",
@@ -58,6 +58,15 @@
     {
       "category": "World",
       "source": "BBC News",
+      "title": "US strike on Havana in maps and images",
+      "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
+      "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d27d/live/b94dfc60-038b-11f2-961e-b970dd85c568.jpg",
+      "publishedAt": "2026-12-29T13:34:52Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
       "title": "Democrats push war powers measure after Trump's strikes on Cuba",
       "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
       "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
@@ -67,47 +76,56 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1268/live/8bb72370-0332-11f2-8a55-734c9608dc39.jpg",
-      "publishedAt": "2026-12-29T00:02:30Z"
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ba/live/c453a850-0384-11f2-9b86-01c10af872fa.jpg",
+      "publishedAt": "2026-12-29T14:27:41Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Putin admits Russian cruise missile entered Finnish airspace",
-      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
-      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2999/live/2ef568d0-02e8-11f2-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2026-12-28T20:03:17Z"
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg",
+      "publishedAt": "2026-12-29T17:54:00Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-      "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
-      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9172/live/409a7130-035a-11f2-b101-2b2b0c7800fe.jpg",
-      "publishedAt": "2026-12-29T09:13:04Z"
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-29T11:19:52Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57cc/live/e36e0c40-036f-11f2-b462-6bbda1ac84cb.png",
-      "publishedAt": "2026-12-29T05:11:42Z"
+      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2e2/live/d4828c10-03a1-11f2-9391-51c9875fea60.jpg",
+      "publishedAt": "2026-12-29T18:33:55Z"
     },
     {
-      "category": "World",
-      "source": "BBC News",
-      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-      "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
-      "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7523/live/192a3fe0-fe64-11f1-857b-116d6e26972c.jpg",
-      "publishedAt": "2026-12-28T19:00:14Z"
+      "category": "Science & Tech",
+      "source": "BBC Science",
+      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2e2/live/d4828c10-03a1-11f2-9391-51c9875fea60.jpg",
+      "publishedAt": "2026-12-29T18:33:55Z"
+    },
+    {
+      "category": "Science & Tech",
+      "source": "BBC Science",
+      "title": "Flooding and power outages as storms hit US coasts",
+      "summary": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel.",
+      "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5a8/live/428d2ac0-03ad-11f2-83aa-1be806eb3ef7.jpg",
+      "publishedAt": "2026-12-29T18:15:14Z"
     },
     {
       "category": "Science & Tech",
@@ -117,24 +135,6 @@
       "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7181/live/4e627940-fdf4-11f1-857b-116d6e26972c.jpg",
       "publishedAt": "2026-12-29T06:58:34Z"
-    },
-    {
-      "category": "Science & Tech",
-      "source": "BBC Science",
-      "title": "'Fireball' meteor shower to end the year and start 2027",
-      "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
-      "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44c3/live/94fb85f0-ee67-11f1-99a1-253766e7ad8b.jpg",
-      "publishedAt": "2026-12-28T14:16:14Z"
-    },
-    {
-      "category": "Science & Tech",
-      "source": "BBC Science",
-      "title": "US northeast braces for another powerful winter storm",
-      "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
-      "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78dc/live/c4598b20-0218-11f2-bd56-651598cca0c5.jpg",
-      "publishedAt": "2026-12-27T22:04:40Z"
     },
     {
       "category": "Science & Tech",
