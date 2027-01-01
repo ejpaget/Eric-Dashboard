@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:49:24.194414Z",
+  "updatedAt": "2027-01-01T03:43:59.379658Z",
   "stories": [
     {
       "category": "Local",
@@ -31,11 +31,11 @@
     {
       "category": "Local",
       "source": "Nevada County, CA (.gov)",
-      "title": "County Purchases Grass Valley Motel for Use as Homeless Veteran Housing - Nevada County, CA (.gov)",
-      "summary": "County Purchases Grass Valley Motel for Use as Homeless Veteran Housing Nevada County, CA (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43OXlObVB3WEh1NWF4UVV0Vmg4bmlGbXBfZktvTWVkX21uQ2N6TDFuUXN1aXkxMnJUQlRTOXdaMzdPR0RkR05ES2h4SGw3ME1RMWlyYjNZajRDenNlbGJHY01ZZ2hqZw?oc=5",
+      "title": "News Flash Archive - Election Operations Move to Ballot Processing Center in Grass Valley Friday, Oct. 2 - Nevada County, CA (.gov)",
+      "summary": "News Flash Archive - Election Operations Move to Ballot Processing Center in Grass Valley Friday, Oct. 2 Nevada County, CA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84N0wzUmJ4eHl6RGhudHlWa1R2QlJ3NmROaE9tVVVHZGJQcGhGTnJPcHVibk9JamNLWkNpVmZ1UkVqbHVYWl9aeElnbkIwWWVVbGdIbFB3UmoydExBYzZzeE1ocUdfTEVYeGJR?oc=5",
       "imageUrl": "",
-      "publishedAt": "2026-12-18T06:08:30Z"
+      "publishedAt": "2026-09-29T20:28:23Z"
     },
     {
       "category": "Local",
@@ -58,6 +58,24 @@
     {
       "category": "World",
       "source": "BBC News",
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+      "publishedAt": "2027-01-01T01:43:18Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+      "publishedAt": "2026-12-31T23:49:15Z"
+    },
+    {
+      "category": "World",
+      "source": "BBC News",
       "title": "'The toughest year for Cubans' - BBC reports from Havana",
       "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
       "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
@@ -76,47 +94,29 @@
     {
       "category": "World",
       "source": "BBC News",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
-      "publishedAt": "2026-12-31T17:53:40Z"
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
+      "publishedAt": "2027-01-01T02:52:11Z"
     },
     {
       "category": "World",
       "source": "BBC News",
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2026-12-31T12:33:17Z"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-      "publishedAt": "2026-12-31T20:15:31Z"
-    },
-    {
-      "category": "World",
-      "source": "BBC News",
-      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-      "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png",
-      "publishedAt": "2026-12-31T17:09:13Z"
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg",
+      "publishedAt": "2027-01-01T01:08:55Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Science",
-      "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
-      "summary": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
-      "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f73c/live/c5b714b0-054c-11f2-857b-116d6e26972c.jpg",
-      "publishedAt": "2026-12-31T19:11:20Z"
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
+      "publishedAt": "2027-01-01T02:52:11Z"
     },
     {
       "category": "Science & Tech",
@@ -125,16 +125,16 @@
       "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
-      "publishedAt": "2026-12-31T18:59:27Z"
+      "publishedAt": "2027-01-01T02:43:08Z"
     },
     {
       "category": "Science & Tech",
       "source": "BBC Science",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
-      "publishedAt": "2026-12-31T17:53:40Z"
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+      "publishedAt": "2027-01-01T01:43:18Z"
     },
     {
       "category": "Science & Tech",
